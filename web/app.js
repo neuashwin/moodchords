@@ -1,6 +1,10 @@
 // Moodchords web app (PWA). The Swift app's screens, rebuilt with plain JS.
 import * as C from "./core.js";
 import { ICONS } from "./icons.js";
+import { applySync } from "./library.js";
+
+// Set only inside the Android app (android/): saves files and keeps the screen on.
+const native = window.MoodchordsAndroid || null;
 
 // ================================================================ utilities
 
@@ -290,7 +294,7 @@ const isStandalone = () => window.matchMedia("(display-mode: standalone)").match
 const isIOS = () => /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
 
 function installBanner() {
-  if (isStandalone() || db.prefs.installDismissed) return "";
+  if (native || isStandalone() || db.prefs.installDismissed) return "";
   if (deferredInstall) return `<div class="install">${icon("download")}<p><b>Install Moodchords</b><br>Use it like an app, even offline.</p><button class="text-btn primary" id="do-install">Install</button><button id="x-install" aria-label="Dismiss">${icon("close")}</button></div>`;
   if (isIOS()) return `<div class="install">${icon("ios_share")}<p><b>Install on your iPhone:</b> tap Share ${icon("ios_share")} in Safari, then <b>Add to Home Screen</b>.</p><button id="x-install" aria-label="Dismiss">${icon("close")}</button></div>`;
   return "";
@@ -500,6 +504,7 @@ route("/song/([^/]+)", (id) => {
 
 let wakeLock = null;
 async function keepAwake(on) {
+  if (native) { native.keepAwake(!!on); return; }
   try {
     if (on && "wakeLock" in navigator && !wakeLock) {
       wakeLock = await navigator.wakeLock.request("screen");
@@ -782,7 +787,7 @@ function addSheet() {
     <div class="stack">
       <button class="option" data-a="paste"><span class="oi accent">${icon("content_paste")}</span><span><b>Paste song</b><span>Lyrics with [chords], from notes or a website</span></span><span class="chev">${icon("chevron_right")}</span></button>
       <button class="option" data-a="file"><span class="oi">${icon("description")}</span><span><b>Import files</b><span>.txt or ChordPro (.cho), one song per file, or a backup</span></span><span class="chev">${icon("chevron_right")}</span></button>
-      ${"webkitdirectory" in document.createElement("input") && !isIOS() ? `<button class="option" data-a="folder"><span class="oi">${icon("folder_open")}</span><span><b>Import a folder</b><span>Every song file inside, sorted by language folder</span></span><span class="chev">${icon("chevron_right")}</span></button>` : ""}
+      ${"webkitdirectory" in document.createElement("input") && !isIOS() && !native ? `<button class="option" data-a="folder"><span class="oi">${icon("folder_open")}</span><span><b>Import a folder</b><span>Every song file inside, sorted by language folder</span></span><span class="chev">${icon("chevron_right")}</span></button>` : ""}
       <button class="option" data-a="samples"><span class="oi">${icon("library_music")}</span><span><b>Sample songs</b><span>Two original songs to try the app</span></span><span class="chev">${icon("chevron_right")}</span></button>
     </div>
     <div style="text-align:center"><button class="link-btn" data-a="template">${icon("description")} Start from the template</button></div>`, {
@@ -1011,6 +1016,7 @@ route("/edit/([^/]+)", (id) => {
     });
     $("#delete").addEventListener("click", () => {
       if (!confirm(`Delete “${parsed(song).title}”? This can't be undone.`)) return;
+      if (song.remote) db.hidden = [...(db.hidden || []), song.remote.id]; // so the next sync doesn't bring it back
       db.songs = db.songs.filter((s) => s.id !== id); save(); toast("Song deleted");
       replace("#/");
     });
@@ -1034,6 +1040,7 @@ route("/moods", () => {
       <div class="menu">
         <button id="backup">Back up all songs<span>${icon("download")}</span></button>
         <button id="restore">Restore from a backup<span>${icon("upload_file")}</span></button>
+        <button id="sync">Check for new songs<span>${icon("download")}</span></button>
         <button id="theme">Appearance: ${({ "": "Match system", light: "Light", dark: "Stage (dark)" })[db.prefs.theme || ""]}<span>${icon("bedtime")}</span></button>
       </div>
       <p class="help">Songs are saved in this browser only. Back up before clearing browser data or switching phones.</p>
@@ -1045,6 +1052,7 @@ route("/moods", () => {
     $$("[data-down]").forEach((b) => b.addEventListener("click", () => { const i = +b.dataset.down; [db.moods[i + 1], db.moods[i]] = [db.moods[i], db.moods[i + 1]]; save(); draw(); }));
     $("#backup").addEventListener("click", downloadBackup);
     $("#restore").addEventListener("click", () => pickFiles(false));
+    $("#sync").addEventListener("click", async () => { await syncSongs({ manual: true }); draw(); });
     $("#theme").addEventListener("click", () => {
       const order = ["", "light", "dark"];
       db.prefs.theme = order[(order.indexOf(db.prefs.theme || "") + 1) % 3];
@@ -1095,6 +1103,7 @@ function moodEditor(mood, done) {
 
 function downloadBackup() {
   const data = { app: "moodchords", version: 1, exportedAt: new Date().toISOString(), songs: db.songs, moods: db.moods };
+  if (native) { native.saveFile(`moodchords-backup-${new Date().toISOString().slice(0, 10)}.json`, JSON.stringify(data, null, 1)); return; }
   const blob = new Blob([JSON.stringify(data, null, 1)], { type: "application/json" });
   const a = document.createElement("a");
   a.href = URL.createObjectURL(blob);
@@ -1113,6 +1122,7 @@ async function restoreBackup(file) {
     for (const s of data.songs) {
       if (typeof s.source !== "string" || !C.tryParse(s.source) || existing.has(C.duplicateKey(s.source))) continue;
       db.songs.push({ id: uid(), source: s.source, isFavorite: !!s.isFavorite, isReady: !!s.isReady, scrollSpeed: Number(s.scrollSpeed) || 1, createdAt: s.createdAt || Date.now() });
+      if (s.remote && typeof s.remote.id === "string" && !db.songs.some((x) => x.remote?.id === s.remote.id)) db.songs.at(-1).remote = { id: s.remote.id, hash: String(s.remote.hash) };
       existing.add(C.duplicateKey(s.source)); added++;
     }
     for (const m of data.moods || []) {
@@ -1121,6 +1131,33 @@ async function restoreBackup(file) {
     }
     save(); toast(`Restored ${plural(added, "song")}`); replace("#/"); render();
   } catch { toast("That file isn't a Moodchords backup"); }
+}
+
+// ================================================================ songs from GitHub
+
+// songs.json is built from the repo's songs/ folder on every push. Offline is fine: the
+// songs already synced are stored on the phone.
+let syncing = false;
+const isBrowsing = () => /^#?\/?$|^#\/(favourites|mood\/)/.test(location.hash) && !layer.innerHTML;
+async function syncSongs({ manual = false } = {}) {
+  // Never swap songs underneath someone who is playing or editing one.
+  if (syncing || (!manual && !isBrowsing())) return;
+  syncing = true;
+  try {
+    const res = await fetch("songs.json", { cache: "no-cache" });
+    if (!res.ok) throw new Error();
+    const list = (await res.json()).songs;
+    if (!Array.isArray(list)) throw new Error();
+    if (!manual && !isBrowsing()) return;
+    const r = applySync(db, list, uid);
+    save();
+    if (r.added || r.updated || r.removed) {
+      const parts = [r.added && `${plural(r.added, "new song")}`, r.updated && `${r.updated} updated`, r.removed && `${r.removed} removed`].filter(Boolean);
+      if (!manual) { const y = scrollY; render(); scrollTo(0, y); }
+      toast(parts.join(" · "));
+    } else if (manual) toast("You have all the latest songs");
+  } catch { if (manual) toast("Couldn't check. Are you online?"); }
+  finally { syncing = false; }
 }
 
 // ================================================================ boot
@@ -1132,6 +1169,17 @@ function applyTheme() {
 applyTheme();
 render();
 
+syncSongs();
+let swReg = null;
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState !== "visible") return;
+  syncSongs();
+  swReg?.update().catch(() => {});
+});
+
 if ("serviceWorker" in navigator && location.protocol !== "file:") {
-  navigator.serviceWorker.register("sw.js").catch(() => {});
+  const hadWorker = !!navigator.serviceWorker.controller;
+  navigator.serviceWorker.register("sw.js").then((r) => { swReg = r; }).catch(() => {});
+  // A new version of the app was just downloaded: switch to it if nobody is mid-song.
+  navigator.serviceWorker.addEventListener("controllerchange", () => { if (hadWorker && isBrowsing()) location.reload(); });
 }

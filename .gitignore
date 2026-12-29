@@ -22,3 +22,13 @@ Design/Moodchords design/uploads/
 
 # The design zip is already unzipped in Design/
 *.zip
+
+# Built from songs/ by tools/build-songs.mjs
+web/songs.json
+
+# Android signing key: anyone who has it can publish fake updates. Back it up, never upload it.
+Android signing key/
+*.p12
+*.keystore
+android/.gradle/
+android/local.properties

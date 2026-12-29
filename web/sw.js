@@ -1,8 +1,8 @@
 // Moodchords service worker: caches the whole app so it works offline.
-// Bump VERSION whenever any app file changes, so phones pick up the new version.
-const VERSION = "moodchords-v1";
+// GitHub stamps VERSION on every deploy, so phones pick up each new version by themselves.
+const VERSION = "moodchords-dev";
 const FILES = [
-  "./", "index.html", "styles.css", "app.js", "core.js", "icons.js", "manifest.webmanifest",
+  "./", "index.html", "styles.css", "app.js", "core.js", "library.js", "icons.js", "manifest.webmanifest",
   "icons/icon-192.png", "icons/icon-512.png", "icons/maskable-512.png", "icons/apple-touch-icon.png",
   "fonts/barlow-latin-500-normal.woff2", "fonts/barlow-latin-500-italic.woff2", "fonts/barlow-latin-600-normal.woff2",
   "fonts/barlow-latin-700-normal.woff2", "fonts/barlow-latin-800-normal.woff2", "fonts/barlow-condensed-latin-800-normal.woff2",
@@ -28,6 +28,7 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
+  if (req.url.split("?")[0].endsWith("/songs.json")) return; // always the latest list; the app keeps its own copy
   e.respondWith(
     caches.open(VERSION).then(async (cache) => {
       const key = req.mode === "navigate" ? "index.html" : req;

@@ -132,8 +132,11 @@ The owner is building it for personal use first, with a public App Store release
 - **Text editor:** smart quotes and dashes are off (curly quotes break `{title: …}`), and highlighting is skipped while the keyboard has marked (composing) text.
 - After each change: build, run in the simulator, and check against the design file. Keep previews working with in-memory SwiftData.
 
-## Web app (PWA) in `web/`
-- A plain HTML/CSS/JS rebuild of the app so it runs on iPhone, Android and computers without an app store. Live at https://neuashwin.github.io/moodchords/ (GitHub Pages via `.github/workflows/pages.yml`; repo Settings → Pages → Source must be "GitHub Actions").
-- `web/core.js` ports `Core/` (parser, converter, chord shapes, YIN, source editing); keep it in step with the Swift logic. Tests: `node --experimental-default-type=module web/tests/core.test.mjs`.
-- Storage is `localStorage` in the browser (key `moodchords.v1`), with a JSON backup/restore on the Moods screen. No songs are bundled; only the two original sample songs.
-- After changing any file in `web/`, bump `VERSION` in `web/sw.js` so installed copies update.
+## Web app, shared songs and Android app (the main version since Dec 2026)
+The owner moved off Xcode-only so Android users can join. How to run it all: `UPDATE-GUIDE.md`.
+- **`web/`** is plain HTML/CSS/JS, live at https://neuashwin.github.io/moodchords/. `pages.yml` runs the tests, builds `songs.json`, stamps `VERSION` in `sw.js` (leave it as `moodchords-dev`) and deploys on every push. List any new file in `sw.js` `FILES`.
+- `web/core.js` ports `Core/`; keep it in step with the Swift logic. Tests: `node web/tests/core.test.mjs && node web/tests/library.test.mjs`.
+- **`songs/`**: the owner uploads song files here on github.com and the app shows them. `tools/build-songs.mjs` turns them into `web/songs.json` (git-ignored); one file may hold many songs. `web/library.js` syncs: songs edited on a phone are never overwritten, and songs deleted on a phone stay deleted. **Claude never adds copyrighted lyrics here, and never copies `Songs Collection/` into it.**
+- Storage is `localStorage` (key `moodchords.v1`), with backup/restore on the Moods screen. Synced songs carry `remote: {id, hash}`; ones deleted locally are listed in `hidden`.
+- **`android/`**: a small Java WebView app (no libraries) that opens the live site, so web changes don't need a new APK. `window.MoodchordsAndroid` provides `keepAwake` and `saveFile`. There's no Java or Android SDK on the owner's Mac: `android.yml` builds, signs, tries it on an emulator and publishes a Release (run by hand with a version number).
+- **Signing key**: `Android signing key/` (git-ignored) and the repo secrets `ANDROID_KEYSTORE_BASE64` / `ANDROID_KEYSTORE_PASSWORD`. Never replace it: installed apps could no longer update.

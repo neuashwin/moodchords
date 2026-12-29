@@ -7,14 +7,17 @@ scrolls by itself, hands-free. Songs can be in English, Nepali or Hindi (Devanag
 
 Built with SwiftUI and SwiftData. Everything stays on the phone: no accounts, no network.
 
-## Use it now, on any phone (free)
+## Get the app (free)
 
-There's also a **web app version** that works on iPhone, Android and computers, with no app store:
+| Phone | How |
+|---|---|
+| **Android** | [**Download Moodchords.apk**](https://github.com/neuashwin/moodchords/releases/latest/download/Moodchords.apk), open it, and allow installing from your browser when asked. |
+| **iPhone** | Open [neuashwin.github.io/moodchords](https://neuashwin.github.io/moodchords/) in Safari → Share → **Add to Home Screen**. |
+| **Computer** | Open [neuashwin.github.io/moodchords](https://neuashwin.github.io/moodchords/). |
 
-**👉 https://neuashwin.github.io/moodchords/**
+It works offline after the first start, and new songs and features arrive by themselves.
 
-On iPhone: open it in Safari → Share → **Add to Home Screen**. On Android: open it in Chrome → **Install app**.
-It works offline once installed. The code is in [`web/`](web/).
+**Want to add songs?** Put a text file in [`songs/`](songs/README.md) and the app picks it up.
 
 ## Features
 
@@ -33,12 +36,16 @@ It works offline once installed. The code is in [`web/`](web/).
   Sheets copied from chord websites ("chords above the lyrics") are converted automatically.
 - **Edit songs** in a chord-highlighting editor with live preview.
 
-## Requirements
+## Build the native iPhone app
+
+The original SwiftUI version, for people with Xcode.
+
+### Requirements
 
 - Xcode with the **iOS 27** SDK
 - An iPhone (or simulator) on **iOS 27.0** or later (iPhone only)
 
-## Build and run
+### Build and run
 
 1. Clone the repo and open `GuitarAppFinal/GuitarAppFinal.xcodeproj`.
 2. Select the **GuitarAppFinal** target → **Signing & Capabilities**:
@@ -48,8 +55,9 @@ It works offline once installed. The code is in [`web/`](web/).
 
 ## Songs
 
-No songs are included: song lyrics are copyrighted. The app starts empty. Add your own
-songs with **+ → Paste song** or **Import file**. Two original sample songs you can try are in
+The web and Android apps show the songs in [`songs/`](songs/README.md). The native iPhone app starts
+empty. Most song lyrics are copyrighted, so only share songs you have the rights to. Add your own
+songs privately with **+ → Paste song** or **Import file**. Two original sample songs you can try are in
 [`sample-songs/`](sample-songs/).
 
 ### Song format
@@ -92,7 +100,10 @@ have the rights to.
 | `GuitarAppFinal/GuitarAppFinal/Screens/` | The app's screens |
 | `GuitarAppFinal/GuitarAppFinalTests/` | Unit tests (Swift Testing) |
 | `PRD.md`, `M2-PLAN.md`, `Design/` | Product spec, build plan and the UI design |
-| `web/` | The web app (PWA) version, published to GitHub Pages |
+| `web/` | The web app, published to GitHub Pages |
+| `songs/` | The shared songs, one text file each |
+| `android/` | The Android app that wraps the web app |
+| `UPDATE-GUIDE.md` | How to add songs, change the app and release it |
 
 ## Licence
 

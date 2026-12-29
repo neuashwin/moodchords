@@ -1,11 +1,11 @@
-# Publishes the web app in web/ to GitHub Pages on every push to main.
-# One-time setup: repo Settings → Pages → Build and deployment → Source: "GitHub Actions".
-name: Deploy web app to GitHub Pages
+# Publishes the web app, with the songs in songs/, on every push to main.
+# One-time setup (done): repo Settings → Pages → Source: "GitHub Actions".
+name: Publish app and songs
 
 on:
   push:
     branches: [main]
-    paths: ["web/**", ".github/workflows/pages.yml"]
+    paths: ["web/**", "songs/**", "tools/build-songs.mjs", ".github/workflows/pages.yml"]
   workflow_dispatch:
 
 permissions:
@@ -25,9 +25,20 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Test
+        run: node web/tests/core.test.mjs && node web/tests/library.test.mjs
+      - name: Collect the songs
+        run: node tools/build-songs.mjs songs web/songs.json
+      - name: Stamp the version, so installed copies update
+        run: |
+          # Only the app's own files count: adding songs shouldn't re-download the whole app.
+          V=$(find web -type f ! -name songs.json ! -path '*/tests/*' | sort | xargs sha256sum | sha256sum | cut -c1-12)
+          sed -i "s/moodchords-dev/moodchords-$V/" web/sw.js
+          grep "moodchords-$V" web/sw.js
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
-        with:
-          path: web
+        with: { path: web }
       - id: deployment
         uses: actions/deploy-pages@v4

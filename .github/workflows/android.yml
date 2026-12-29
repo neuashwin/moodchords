@@ -1,0 +1,64 @@
+# Builds the Android app, starts it on a virtual phone, then publishes it under Releases.
+# To release: Actions → "Release Android app" → Run workflow → type a version like 1.1
+name: Release Android app
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version number, e.g. 1.1"
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    env:
+      VERSION_NAME: ${{ inputs.version }}
+      VERSION_CODE: ${{ github.run_number }}
+    steps:
+      - name: Check the version number
+        run: '[[ "$VERSION_NAME" =~ ^[0-9]+(\.[0-9]+){1,2}$ ]] || { echo "::error::Use a version like 1.1"; exit 1; }'
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with: { distribution: temurin, java-version: 17 }
+      - uses: gradle/actions/setup-gradle@v4
+        with: { gradle-version: "8.9" }
+      - name: Build
+        working-directory: android
+        env:
+          KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          [ -n "$KEYSTORE_BASE64" ] || { echo "::error::The signing key secret is missing"; exit 1; }
+          export KEYSTORE_FILE="$RUNNER_TEMP/key.p12"
+          echo "$KEYSTORE_BASE64" | base64 -d > "$KEYSTORE_FILE"
+          gradle assembleRelease --no-daemon
+          rm "$KEYSTORE_FILE"
+          cp app/build/outputs/apk/release/app-release.apk ../Moodchords.apk
+      - name: Check the signature
+        run: '"$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)/apksigner" verify --print-certs Moodchords.apk'
+      - name: Allow the virtual phone to run fast
+        run: |
+          echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules
+          sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
+      - name: Start it on a virtual phone
+        uses: reactivecircus/android-emulator-runner@v2
+        with:
+          api-level: 34
+          arch: x86_64
+          target: google_apis
+          script: bash android/smoke-test.sh
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: screenshots, path: "*.png", if-no-files-found: ignore }
+      - name: Publish the release
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          gh release create "v$VERSION_NAME" Moodchords.apk --target "$GITHUB_SHA" --title "Moodchords $VERSION_NAME" --notes "**Android:** download **Moodchords.apk** below and open it. Android asks once to allow installing from your browser.
+
+          **iPhone:** open https://neuashwin.github.io/moodchords/ in Safari, then Share → Add to Home Screen.
+
+          New songs and most improvements arrive by themselves, with no new download."

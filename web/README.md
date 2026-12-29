@@ -22,7 +22,7 @@ with cue card and chord diagrams, Play mode (count-in, auto-scroll, tap to pause
 speed, text size, screen stays awake), the guitar tuner, and adding songs by pasting,
 importing `.txt` / `.cho` files or a folder, with chords-above-lyrics sheets converted automatically.
 
-No songs are included (lyrics are copyrighted). Two original sample songs are one tap away.
+The shared songs come from [`songs/`](../songs/README.md) in this repo. The app checks for changes each time it's opened.
 
 ## How it's built
 
@@ -33,13 +33,14 @@ Plain HTML, CSS and JavaScript. No build step, no framework, no server.
 | `index.html`, `styles.css` | The page and the design tokens from `Design/` |
 | `app.js` | Screens, navigation, storage (`localStorage`) |
 | `core.js` | Ports of the Swift `Core/`: ChordPro parser, chord-sheet converter, chord shapes, YIN pitch detection, source editing |
+| `library.js` | Keeps the phone's songs in step with `songs/` |
 | `icons.js` | Material Symbols Rounded icons as SVG paths |
 | `sw.js`, `manifest.webmanifest` | Offline caching and install info |
 | `fonts/` | Barlow, Barlow Condensed, DM Mono, Noto Sans Devanagari (SIL Open Font License) |
-| `tests/core.test.mjs` | Tests ported from the Swift test suite |
+| `tests/` | Tests for the core (ported from Swift) and the song syncing |
 
-Run it locally: `python3 -m http.server --directory web 8000`, then open http://localhost:8000.
-Run the tests: `node --experimental-default-type=module web/tests/core.test.mjs`.
+Run it locally: `node tools/build-songs.mjs && python3 -m http.server --directory web 8000`, then open http://localhost:8000.
+Run the tests: `node web/tests/core.test.mjs && node web/tests/library.test.mjs`.
 
 It deploys to GitHub Pages automatically on every push to `main` (`.github/workflows/pages.yml`).
-After changing any file, bump `VERSION` in `sw.js` so installed copies pick up the update.
+The deploy stamps a new version in `sw.js`, so installed copies update by themselves.
