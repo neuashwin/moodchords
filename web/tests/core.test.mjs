@@ -64,6 +64,13 @@ t("setField", () => {
   s = C.setField("key", "", s); assert.equal(C.fieldValue("key", s), null);
   s = C.setFieldList("mood", ["Sad", "Jolly"], s); assert.deepEqual(C.fieldList("mood", s), ["Sad", "Jolly"]);
 });
+t("play start", () => {
+  const start = (src) => { const l = C.parse("{title: A}\n" + src).lines.filter((x) => x.type !== "note"); return l[C.playStartIndex(l)]; };
+  assert.equal(start("[Intro]\n[G] [D]\n\n[Verse 1]\n[G]Hi there").text, "Verse 1");
+  assert.equal(start("[Intro]\n[G] [D]\n[G]Hi there").segments[0].text, "Hi there");
+  assert.equal(start("[Verse]\n[G]Hi").text, "Verse");
+  assert.equal(C.playStartIndex(C.parse("{title: A}\n[G] [C]").lines), 0);
+});
 t("renamed tags", () => assert.deepEqual(C.renamedTags(["sad", "Jolly"], "Sad", "Jolly"), ["Jolly"]));
 
 // Pitch

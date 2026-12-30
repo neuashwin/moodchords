@@ -252,6 +252,18 @@ function markNotes(lines) {
   return out;
 }
 
+/**
+ * Where Play mode starts scrolling: the first line with words to sing, or its
+ * section heading when one sits right above it. Intro chords before that are skipped.
+ */
+export function playStartIndex(lines) {
+  const first = lines.findIndex((l) => l.type === "lyrics" && l.segments.some((s) => s.text.trim()));
+  if (first <= 0) return 0;
+  let i = first - 1;
+  while (i >= 0 && lines[i].type === "blank") i--;
+  return i >= 0 && lines[i].type === "section" ? i : first;
+}
+
 function tidyBlankLines(lines) {
   const out = [];
   for (const l of lines) {

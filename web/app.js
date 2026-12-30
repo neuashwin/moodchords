@@ -529,21 +529,24 @@ route("/play/([^/]+)", (id) => {
     <div id="ov"></div><div id="toastspot"></div>
   </div>`;
   const root = $("#play"), lyr = $("#lyrics"), ov = $("#ov"), prog = $("#prog"), left = $("#left"), status = $("#status");
-  let phase = "count", count = 3, t = 0, last = 0, raf = 0, countTimer = 0, lineEls = [], tops = [], contentH = 0;
+  let phase = "count", count = 3, t = 0, last = 0, raf = 0, countTimer = 0, lineEls = [], tops = [], contentH = 0, startTop = 0;
   const topInset = () => Math.max(140, 100 + (parseFloat(getComputedStyle(root).getPropertyValue("--safe-t")) || 0));
   const readingLine = () => root.clientHeight * 0.32;
-  const travel = () => Math.max(contentH + topInset() - readingLine() - 60, 0);
+  // Scrolling starts at the first sung line, so intro chords and headings before it are skipped.
+  const startIndex = C.playStartIndex(lines);
+  const travel = () => Math.max(contentH + topInset() - readingLine() - 60 - startTop, 0);
   const measure = () => {
     fixWrappedRows(lyr);
     lineEls = $$("[data-i]", lyr);
     tops = lineEls.map((el) => el.offsetTop);
     contentH = lyr.scrollHeight;
+    startTop = tops[startIndex] || 0;
   };
   const opening = p.chords.filter(C.isChord).slice(0, 4);
 
   function paint() {
     const frac = Math.min(t / duration, 1);
-    const off = travel() * frac;
+    const off = startTop + travel() * frac;
     lyr.style.transform = `translateY(${topInset() - off}px)`;
     prog.style.width = `${frac * 100}%`;
     left.textContent = "-" + C.formatDuration(Math.max(duration - t, 0));
