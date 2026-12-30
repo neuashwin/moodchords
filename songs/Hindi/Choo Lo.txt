@@ -1,0 +1,139 @@
+{title: Choo Lo}
+{artist: The Local Train}
+{key: E}
+{capo: none}
+{mood: Campfire}
+{crowd: Friends}
+
+Chords for Intro (arpeggiated)
+E5      xxx900
+Esus2   x-x-x-11-0-0
+E*      x-x-x-13-0-0
+Asus2*  x-x-x-14-0-0
+Bsus4*  x-x-x-16-0-0
+ 
+Emaj7   xxx800 (no3)
+Asus2   xxx200
+Bsus4   xxx400
+Aadd9   xxx600 (bass plays A)
+Badd11  xxx800 (bass plays B)
+ 
+ 
+[Intro]
+E5       Esus2       E*       Asus2*  Bsus4*  x2
+ 
+E5 Emaj7 Asus2    E5 Emaj7 Bsus4
+E5 Emaj7 Aadd9    Badd11
+ 
+ 
+[Verse]
+           E         B
+Khada hoon aaj bhi wahin
+            A        B
+Ke dil phir bekarar hai
+           E         B
+Khada hoon aaj bhi wahin
+        A         B
+Ke tera intezaar hai
+ 
+ 
+[Chorus]
+             C#m     B
+Choo lo jo mujhe tum kabhi
+           A       B
+Kho na jau main raat din
+          C#m       B    A  B
+Nazaron mein tum ho base
+ 
+          C#m       B
+Keh do jo ab tum ek baar
+        A       B
+Mere ho bas tum mere
+          C#m       B    A  B
+Nazaron mein tum ho base
+ 
+ 
+[Interlude]
+E  B   A  B
+C#m     B     A     B
+ 
+ 
+[Verse]
+           E         B
+Khada hoon aaj bhi wahin
+       A          B
+Lagi teri hi aas hai
+      E          B
+Kaisi hai ye bebasi
+         A             B
+Ye kaisi dil ki pyaas hai
+ 
+ 
+[Chorus]
+             C#m     B
+Choo lo jo mujhe tum kabhi
+           A       B
+Kho na jau main raat din
+          C#m       B    A  B
+Nazaron mein tum ho base
+ 
+          C#m       B
+Keh do jo ab tum ek baar
+        A       B
+Mere ho bas tum mere
+          C#m       B    A  B
+Nazaron mein tum ho base
+ 
+ 
+[Bridge]
+    C#m      B
+Reh jaunga yuhi
+      A         B
+Bas yuhi, bas yuhi
+    C#m      B
+Reh jaunga yuhi
+      A         B
+Bas yuhi, bas yuhi
+    C#m      B
+Reh jaunga yuhi
+      A         B
+Bas yuhi, bas yuhi
+    C#m      B
+Reh jaunga yuhi
+      A         B
+Bas yuhi, bas yuhi
+ 
+ 
+[Chorus]
+             C#m     B
+Choo lo jo mujhe tum kabhi
+           A       B
+Kho na jau main raat din
+          C#m       B    A  B
+Nazaron mein tum ho base
+ 
+          C#m       B
+Keh do jo ab tum ek baar
+        A       B
+Mere ho bas tum mere
+          C#m       B    A  B
+Nazaron mein tum ho base
+ 
+ 
+[Solo]
+E  B   A  B
+C#m  B   A  B
+E  B   A  B
+C#m  B   A  B
+ 
+ 
+[Outro]
+            E
+Haan main ruka hoon
+          B
+Tu jaa chuka hai
+            A
+Haan main ruka hoon
+          B
+Tu jaa chuka hai
+X

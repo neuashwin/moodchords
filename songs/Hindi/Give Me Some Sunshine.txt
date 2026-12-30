@@ -1,0 +1,152 @@
+{title: Give Me Some Sunshine}
+{artist: Suraj Jagan & Sharman Joshi}
+{key: C}
+{capo: none}
+{mood: Campfire}
+{crowd: Friends, Mixed}
+
+[Notes]
+1. Slide 7\3 on 5th string after the first line of the intro. N.C. means no 
+chords.
+2. The F & G chords in the intro and outro should be struck only at the last 
+stroke.
+3. The instrumental refers to the piano portion.
+ 
+ 
+[Chords]
+C        x32010
+F        x33211
+G        320033
+ 
+ 
+[Intro]
+N.C.
+Sari umra hum mar-mar ke jee liye… Ek pal to ab hume jeene do… jeene do…
+ 
+C F C F C F C G
+C F C F C F C G
+ 
+ 
+[Pre-Chorus]
+C         G        C            G
+Sari umra hum, mar-mar ke jee liye
+   C           G       F            G
+Ek pal to ab humein jeene do, jeene do…
+C         G        C            G
+Sari umra hum, mar-mar ke jee liye
+   C           G       F            G
+Ek pal to ab humein jeene do, jeene do…
+C          G       C           G
+Na na na-na… na-na na na na-na
+C          G       F           G
+Na na na-na… na na na na na na-naaa..
+ 
+ 
+[Chorus]
+C            G
+Give me some sunshine
+C            G
+Give me some rain
+C        G
+Give me another chance
+        F             G
+I wanna grow up once again…
+C            G
+Give me some sunshine
+C            G
+Give me some rain
+C        G
+Give me another chance
+        F             G     C
+I wanna grow up once again…
+ 
+ 
+[Bridge]
+F         C                        F
+Kandho ko kitabo ke bojh ne jhukaya
+       C                            F
+Rishwat dena to khud papa ne sikhaya
+C         F        G      C          F
+99% marks laoge to ghadi, warna chadi
+C                   F
+Likh-likh kar padha hateli par
+       C             F
+Aplha, beta, gamma ka chala
+C                 F        C         F            G
+Concentrated H2SO4 ne pura, pura bachpan jala dala
+ 
+ 
+[Verse]
+C            G     C          G
+Bachpan to gaya, jawani bhi gayi
+   C           G       F           G
+Ek pal to ab humein jeene do jeene do
+C            G     C          G
+Bachpan to gaya, jawani bhi gayi
+   C           G       F           G
+Ek pal to ab humein jeene do jeene do...
+ 
+ 
+[Instrumental]
+e|-12-12---------------12-----------------|
+B|-------13h15---13h15----13h15-----------|
+G|----------------------------------------|
+D|----------------------------------------|
+A|----------------------------------------|
+E|----------------------------------------|
+ 
+e|-12-12----------------------------------|
+B|-------13h15---13p12-10-13-13-10-15-----|
+G|----------------------------------------|
+D|----------------------------------------|
+A|----------------------------------------|
+E|----------------------------------------|
+ 
+ 
+[Pre-Chorus]
+C         G        C            G
+Sari umra hum, mar-mar ke jee liye
+   C           G       F            G
+Ek pal to ab humein jeene do, jeene do…
+C          G       C           G
+Na na na-na… na-na na na na-na
+C          G       F           G
+Na na na-na… na na na na na na-naaa..
+ 
+ 
+[Chorus]
+C            G
+Give me some sunshine
+C            G
+Give me some rain
+C        G
+Give me another chance
+        F             G
+I wanna grow up once again…
+C            G
+Give me some sunshine
+C            G
+Give me some rain
+C        G
+Give me another chance
+        F             G     C
+I wanna grow up once again…
+ 
+ 
+[Post-Chorus]
+C          G       C           G
+Na na na-na… na-na na na na-na
+C          G       F           G
+Na na na-na… na na na na na na-naaa..
+C          G       C           G
+Na na na-na… na-na na na na-na
+C          G       F           G    C
+Na na na-na… na na na na na na-naaa..
+ 
+ 
+[Outro]
+C  G  C  G
+C  G  C  G
+C  G  C  G
+C  G  C  G  C
+X

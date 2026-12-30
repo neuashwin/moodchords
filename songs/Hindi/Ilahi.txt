@@ -1,0 +1,115 @@
+{title: Ilahi}
+{artist: Arijit Singh}
+{key: A}
+{capo: none}
+{mood: Jolly}
+{crowd: Friends}
+
+[Intro]
+A   A   D   D
+ 
+A    A   D    D
+Oooo     Aaaa
+A    A   D    D
+Oooo     Aaaa
+A    A   D    D
+Oooo     Aaaa
+ 
+[Verse 1]
+A
+Shaame malang si
+D
+Raate surang si
+A
+Baaghi udaan pe hi na jaane kyun
+           D
+Ilahi mera jee aaye aaye
+           A
+Ilahi mera jee aaye aaye
+ 
+A                               A
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+D                               D
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+A                               A
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+D                               D
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+ 
+brrrooom...
+ 
+[Verse 2]
+A
+Kal pe sawaal hai
+D
+jeena filhaal hai
+A
+Khaanabadoshiyon pe hi jaane kyun
+           D
+Ilahi mera jee aaye aaye
+           A
+Ilahi mera jee aaye aaye
+ 
+oooo...
+ 
+A                               A
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+D                               D
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+A                               A
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+D                               D
+Da da dan dan dung dung dang... Da da dan dan dung dung dang...
+ 
+[Solo]
+A   A   D   D
+A   A   D   D
+ 
+[Verse 3]
+D             Bm             F#m
+Mera falsafaa kandhe pe mera basta
+D                 F#m            Bm
+Chala main jahaan le chala mujhe rasta
+D
+Boondon pe nahin
+Bm             D
+Gahre samandar pe woh oo woh...
+           D
+Ilahi mera jee aaye aaye
+           A
+Ilahi mera jee aaye aaye ho...
+ 
+Ho.. na na na....
+ 
+[Solo]
+Bm    D   F       F
+B     D   Fmaj7   Am
+F     Bm  D       A
+F     G   D       D
+Hey..
+ 
+[Verse 4]
+F#m
+Shaame malang si
+A
+Raate surang si
+B                  D
+Baaghi udaan pe hi na jaane kyun
+           Bm7
+Ilahi mera jee aaye aaye
+           G             A
+Ilahi mera jee aaye aaye
+ 
+[Outro]
+A    A     D    D
+O... woh.. O... woh..
+A    A     D    D
+O... woh.. O... woh..
+A    A     D    D
+O... woh.. O... woh..
+A    A     D    D
+O... woh.. O... woh..
+ 
+A
+Ooooo
+X

@@ -1,0 +1,125 @@
+{title: Kesariya}
+{artist: Arijit Singh}
+{key: C}
+{capo: none}
+{mood: Romantic}
+{crowd: Friends, Mixed}
+
+[Intro]
+ 
+e|-0---0---0-------|-----------3-----|
+B|---1---1---1---1-|---3---3-------3-|
+G|-------------0---|-0---0---0---0---|
+D|-----------------|-----------------|
+A|-----------------|-----------------|
+E|-----------------|-----------------|
+ 
+ 
+[Verse 1]
+ 
+C         G
+Mujhko Itna Bataye Koyi
+C                G
+Kaise Tujhse Dil Na Lagaye Koyi
+C                      Am
+Rabba Ne Tujhko Banane Mein
+F                           G
+Kardi Hai Husn Ki Khaali Tijoriyan
+C                    Am
+Kajal Ki Siyahi Se Likhi Hai Tune Jaane
+F                G
+Kitno Ki Love Story’an
+ 
+ 
+[Chorus]
+ 
+N.C.
+Kesariya Tera
+F
+Ishq Hai Piya
+C
+Rang Jaaun Jo Main
+F
+Haath Lagaaun
+    C           C7             F
+Din Beete Saara   Teri Fikr Mein
+      C                 F    G
+Rain Saari Teri Khair Manaau
+ 
+N.C.
+Kesariya Tera
+F
+Ishq Hai Piya
+C
+Rang Jaaun Jo Main
+F
+Haath Lagaaun
+    C           C7             F
+Din Beete Saara   Teri Fikr Mein
+      C                 F    G
+Rain Saari Teri Khair Manaau
+ 
+ 
+[Verse 2]
+ 
+C
+Patjhad Ke Mausam Mein Bhi
+Am    F        G
+Rangi Chanaron Jaisi
+C
+Jhanke Sannaton Mein Tu
+F         G
+Veena Ke Taaron Jaisi......
+C
+Hmmm Sadiyon Se Bhi Lambi Yeh
+Am
+Mann Ki Amavasein Hain
+F
+Aur Tu Phuljhadiyon Wale
+G
+Tyoharon Jaisi
+C                      Am
+Chanda Bhi Deewana Hai Tera
+F
+Jalti Hai Tujhse
+G
+Saari Chhakoriyan
+C                  Am
+Kajal Ki Siyahi Se Likhi Hai Tune Jaane
+F                   G
+Kitno Ki Love Story'an
+ 
+ 
+[Chorus]
+ 
+N.C.
+Kesariya Tera
+F
+Ishq Hai Piya
+C
+Rang Jaaun Jo Main
+F
+Haath Lagaaun
+    C           C7             F
+Din Beete Saara   Teri Fikr Mein
+      C                 F    G
+Rain Saari Teri Khair Manaau
+ 
+N.C.
+Kesariya Tera
+F
+Ishq Hai Piya
+C
+Rang Jaaun Jo Main
+F
+Haath Lagaaun
+    C           C7             F
+Din Beete Saara   Teri Fikr Mein
+      C                 F    G
+Rain Saari Teri Khair Manaau
+ 
+ 
+[Outro]
+C       F
+Keep repeating these 2 chords till the end.
+X
