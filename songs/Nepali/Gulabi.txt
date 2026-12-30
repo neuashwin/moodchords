@@ -1,0 +1,107 @@
+{title: Gulabi}
+{artist: Sushant KC}
+{key: C}
+{capo: 2}
+{mood: Romantic}
+{crowd: Friends}
+
+[Verse 1]
+ 
+C#m       A
+Suna euta kura bhanna
+   E               B
+Chahanthey ma timi lai
+C#m         A
+Maya dherai dherai garchu ta
+E               B
+Bhandina ahiley lai
+C#m          A
+Hera chitthi patra ma lekhe jhai
+  E               B
+Sajilo chai hunna hai
+     C#m               A
+Tara aakha ma aakha ko gahiro sambandha
+  E            B
+Gasera bhanchu ma
+C#m           A
+Nana thari ka tarika ma sochchu
+E                 B
+Huna lai timrai najeek
+     C#m                A
+Tara chaheko hoina kehi bacha maya ko
+E                 B
+Matra paye chumna ti
+     C#m     A   E   B
+Otha timro gulabi
+     C#m     A   E   B
+Otha timro gulabi
+ 
+ 
+[Verse 2]
+ 
+C#m             A
+Janthey ma timi jaha jaha
+E               B
+Lagney thiyau malai
+C#m             A
+Manthey ma je aawaz ma majha
+   E                B
+Gunjinthyo muhana timi
+  C#m        A
+Bitauna kehi mitha pal haru
+E            B
+Chahinna pirati
+   C#m             A
+Yo mutu ra mutu ko gahiro sambandha
+  E     B
+Nasocha hahaa
+C#m           A
+Nana thari ka tarika ma sochchu
+E                 B
+Huna lai timrai najeek
+     C#m                A
+Tara chaheko hoina kehi bacha maya ko
+E                 B
+Matra paye chumna ti
+     C#m     A   E   B
+Otha timro gulabi
+     C#m     A   E   B
+Otha timro gulabi
+ 
+[Verse 3]
+ 
+C#m
+Badliney mausam jhai
+A                    E
+Badliyo mero mann ko haalchaal
+  B
+Nasodha malai
+C#m
+Adkiney mann hoina
+A               E        B
+Mero bilin bhai jancha sadhai
+     C#m           A
+Mera bhawana timra bhawana bhanda
+E             B
+Beglai beglai rahechan
+     C#m           A
+Mera chahana timra chahana samma
+E              B
+Kahiley pani pugenan
+C#m           A
+Nana thari ka tarika ma sochchu
+E                 B
+Huna lai timrai najeek
+     C#m                A
+Tara chaheko hoina kehi bacha maya ko
+E                 B
+Matra paye chumna ti
+     C#m     A   E   B
+Otha timro gulabi
+     C#m     A   E   B
+Otha timro gulabi
+     C#m     A   E   B
+Otha timro gulabi
+     C#m     A   E   B
+Otha timro gulabi
+X

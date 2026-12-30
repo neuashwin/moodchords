@@ -1,0 +1,120 @@
+{title: Yo Man Ta Mero Nepali Ho}
+{artist: 1974 AD}
+{key: C}
+{capo: none}
+{mood: Nostalgic}
+{crowd: Elders, Mixed, Kids}
+
+Strumming Pattern: D-DU-UDU
+ 
+[Intro]
+ 
+C Em7 Am F Dm G7 G7 C C x2
+ 
+[Verse]
+ 
+C         Em       Am                  F   Dm
+Jaso gara je bhana jata sukai laijau malai
+    G        F         C
+Yo mann ta mero Nepali ho
+C         Em       Am                  F   Dm
+Jaso gara je bhana jata sukai laijau malai
+    G        F         C
+Yo mann ta mero Nepali ho
+ 
+            E                Am
+Malai garba cha hamro purkha le
+        F     G    C
+Kati byatha haru sahera
+        F     G    C
+Kati byatha haru sahera
+   E          G              C
+Itihaas ma katha ta lekhekai cha
+ 
+[Verse]
+ 
+C         Em       Am                  F    Dm
+Jaso gara je bhana jata sukai laijau malai
+    G       F          C
+Yo mann ta mero Nepali ho
+ 
+C Em Am F Dm G F C x2
+ 
+   C           Em          Am        F
+Na nai ladai ko maidan bata bhagi dincha
+      Dm        G       C
+Na ta soon ko taraju ma biki dincha
+   C           Em          Am        F
+Na nai ladai ko maidan bata bhagi dincha
+      Dm        G       C
+Na ta soon ko taraju ma biki dincha
+ 
+[Bridge]
+ 
+E5
+Afnai karma ma atal rahena
+A5
+Afnai pasina ma biswas rakhne
+   G5
+Yo maan ta mero
+       C
+Nepali ho
+ 
+[Riff]
+ 
+A5 A5 G5 C5 C5 A5 A5 G5 F5 G5
+ 
+[Solo]
+ 
+C Em Am Am F G C
+ 
+   C        Em         Am      F
+Na nai aru ko bharosa ma bachi dincha
+      Dm    G          C
+Na ta afno adhikar lai lutna dincha
+   C        Em         Am      F
+Na nai aru ko bharosa ma bachi dincha
+      Dm    G          C
+Na ta afno adhikar lai lutna dincha
+ 
+[Bridge]
+ 
+E5
+Himaal  jhai chamkilo safa cha chati
+A5
+Akash jahi fijiyeko bichar cha bisaal
+   G5
+Yo maan ta mero
+       C
+Nepali ho
+ 
+[Outro]
+ 
+C         Em       Am                  F   Dm
+Jaso gara je bhana jata sukai laijau malai
+    G        F         C
+Yo mann ta mero Nepali ho
+C         Em       Am                  F   Dm
+Jaso gara je bhana jata sukai laijau malai
+    G        F         C
+Yo mann ta mero Nepali ho
+ 
+            E                Am
+Malai garba cha hamro purkha le
+        F     G    C
+Kati byatha haru sahera
+        F     G    C
+Kati byatha haru sahera
+   E          G              C
+Itihaas ma katha ta lekhekai cha
+ 
+ 
+C         Em       Am                  F   Dm
+Jaso gara je bhana jata sukai laijau malai
+    G        F         C
+Yo mann ta mero Nepali ho
+C         Em       Am                  F   Dm
+Jaso gara je bhana jata sukai laijau malai
+    G        F         C
+Yo mann ta mero Nepali ho
+X

@@ -1,0 +1,66 @@
+{title: Nihita}
+{artist: John Chamling Rai}
+{key: F#m}
+{capo: 2}
+{mood: Romantic}
+{crowd: Friends}
+
+Capo on 2nd Fret
+ 
+ 
+[Intro]
+F#m E
+ D F#m
+Strumming Pattern: DUU DUU DDU
+ 
+ 
+[Verse 1]
+ 
+A                  E
+Raat kaile katcha holaa
+F#m           E
+Bholi kaile huncha ni
+A                    E
+Sutnai sakeko chaina ma
+F#m           E
+Kaile timlai bhetchu ni
+ 
+Bm           E         A
+Thaha chaina k chahanchau
+Bm            E            A
+ Maanchau ki yaa maandainau
+ 
+ 
+[Verse 2]
+ 
+A                          E
+ Aakhaa mai herna nasake ni
+F#m        E
+Antai heri lajaai dinu
+A                        E
+ Cheu mai hudaa nabole ni
+F#m          E
+Farki farki heri dinu
+ 
+Bm          E
+ Bhandeu na timle ni
+A
+Parkhintheu   
+Bm          E           A
+  Parkherai anido huntheu   
+ 
+F#m                       E
+Pachyaidincha yi najar le timlai
+F#m
+Laagcha kehi vanna
+    E
+Khojdai thyau malai
+  D                  E
+Ho khojdai the timlai
+    F#m
+Bhandeu na
+   D                 E
+Ho sodhdai the timlai
+   F#m
+Bhandeu na
+X

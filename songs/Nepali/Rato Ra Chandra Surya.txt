@@ -1,0 +1,99 @@
+{title: Rato Ra Chandra Surya}
+{artist: Patriotic classic}
+{key: A}
+{capo: none}
+{mood: Nostalgic}
+{crowd: Elders, Mixed, Kids}
+
+[Intro]
+A
+ 
+ 
+[Verse 1]
+A                     A/C#       Bm
+Rato ra chandra surya chaina sadhai sath
+         D              E            A
+Ragat ko rang le huncha hamro chaya, maya
+ 
+ 
+[Pre-Chorus]
+A                           Bm
+Thula pahad le jhalko dinxa gaun ghar
+           D            E                 A
+Sagarmatha chaati ma garba le ardaucha saar
+ 
+ 
+[Chorus]
+       D    E                   A    F#m
+Nepali hami rahau sadhaiba maya garau
+      D             E
+Pyaro afno desh lai man ma rakhera
+D    E     A
+sera zhukau!
+ 
+ 
+[Instrument]
+Bm D E A
+ 
+ 
+[Verse 2]
+A                     A/C#         Bm
+Phoola ko bagaicha ma fulxa lakhau gulab
+       D            E            A
+sansar vare gunjhau khilxa hamro manko palah
+ 
+ 
+[Pre-Chorus]
+A                    A/C#        Bm
+Dherai rang ko sagar jasto hamro desh
+           D             E             A
+Tara jasto chamkancha garcha sara jaha roshan roshan
+ 
+ 
+[Chorus]
+       D    E                   A    F#m
+Nepali hami rahau sadhaiba maya garau
+      D             E
+Pyaro afno desh lai man ma rakhera
+D    E     A
+sera zhukau!
+ 
+ 
+[Instrument]
+A A/C# Bm
+D E A
+ 
+ 
+[Verse 3]
+A                     A/C#         Bm
+Phoola ko bagaicha ma fulxa lakhau gulab
+       D            E            A
+sansar vare gunjhau khilxa hamro manko palah
+ 
+ 
+[Pre-Chorus]
+A                    A/C#        Bm
+Dherai rang ko sagar jasto hamro desh
+           D             E             D      A
+Tara jasto chamkancha garcha sara jaha roshan roshan
+ 
+ 
+[Chorus]
+       D    E                   A    F#m
+Nepali hami rahau sadhaiba maya garau
+      D             E
+Pyaro afno desh lai man ma rakhera
+D    E     A
+sera zhukau!
+ 
+ 
+[Instrument]
+A
+ 
+ 
+[Outro]
+Bm             D      E
+   Uuwooh sera zhukau!
+E        A
+   zhukau!
+X

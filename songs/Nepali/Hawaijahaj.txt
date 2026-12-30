@@ -1,0 +1,127 @@
+{title: Hawaijahaj}
+{artist: Sajjan Raj Vaidya}
+{capo: 4}
+{mood: Jolly}
+{crowd: Friends, Mixed}
+
+[Intro]
+Cadd9 G C G
+ 
+[Solo] - fret number according to capo on 4th
+ 
+e|----------------------------------------------------------------|
+B|------------------------------------3---------------------------|
+G|-------------------4--2----------------4--2h4--4/5--4--0--0--2--|
+D|----0h2--2/5--5h7--------2--2/5--5------------------------------|
+A|----------------------------------------------------------------|
+E|----------------------------------------------------------------|
+ 
+e|-----------------------------------5-7-5------------------------|
+B|-----------------3-3-3/5--3-5-5/8--------8----------------------|
+G|------------2h4-------------------------------------------------|
+D|--0-2--2/5------------------------------------------------------|
+A|----------------------------------------------------------------|
+E|----------------------------------------------------------------|
+ 
+ 
+e|----------------------------------------------------------------|
+B|-8-7--7p5--5p3--3p1--0h1/3--3-----------------------------------|
+G|------------------------------------2--2h4----------------------|
+D|------------------------------5-5-------------------------------|
+A|----------------------------------------------------------------|
+E|----------------------------------------------------------------|
+ 
+| h   Hammer-on
+| /   Slide
+| p   Pull-off
+ 
+Cadd9 G C G
+ 
+[Verse]
+Cadd9   G        C             G
+   Hawaijahaj ma laakhau chadi aaula
+Cadd9     G        C           G
+   Baatai navaye samundra tari aaula
+Cadd9     G               C             G
+   Thaha chaina kasari jasari tesari ma aauchu
+Cadd9  G            C            G
+  Mero man timlai angaali nai bujhauchu
+Em7  G      C       G
+Ahhuuuuu ahhhuuuuuuuu
+    Em7  G      C       G
+Aahhhhuuuuuuuu uuuuuuuuuuu
+ 
+[Chorus]
+Cadd9    G         C         G
+  Dherai gare prayas timilai bhanna
+    Cadd9  G     C          G
+Mera bhawana sabda haru lai shingarera
+Cadd9  G          C        G
+          HmmmmmHmmmmmm
+             Cadd9 G   C    G
+Shabdha haru laaaaai sajayeraa
+     Em7   D           Cadd9      G
+Tara bujhaune timlai maile sabda haru ma sametera
+Em7   D         Cadd9    G
+Kasari paaye khusi timilai maile bhetera
+Em7   D           Cadd9      G
+Sakidaina sambhav chaina timilai
+       Em7     D           Cadd9      G
+Na Angale Samma Maile ma aaune chu tesaile
+     Em7   D     Cadd9  G
+Hawaijaaaaaahaaaaaaaaj ma
+ 
+[Verse]
+Cadd9     G           C            G
+   Bihana belka tyahi eutai sapana boki
+Cadd9    G            C            G
+   Timilai angaalo ma raakhu ma ek choti
+Cadd9   G             C           G
+   Aaja bholi vandai gandai din haru lai
+Cadd9      G              C        G
+   Timilai dekhne din lai aaghi bolai lyaau chu
+Em7  G      C       G
+Ahhuuuuu ahhhuuuuuuuu
+    Em7  G        C     G
+Aahhhhuuuuuuuu uuuuuuuuuuu
+ 
+[Chorus]
+Cadd9     G           C         G
+   Dherai vaisakyo timilai nadekheko
+    Cadd9 G         C            G
+Mero mutu leee aafno dhadkan lai naveteko
+Cadd9  G          C        G
+          HmmmmmHmmmmmm
+          Cadd9     G         C        G
+Tara aba saamu napari vana na maya kasari
+Em7    D              Cadd9      G
+   Bujhaune timlai maile sabda haru ma sametera
+Em7   D         Cadd9    G
+Kasari paaye khusi timilai maile bhetera
+Em7   D           Cadd9      G
+Sakidaina sambhav chaina timilai
+       Em7     D           Cadd9      G
+Na Angale Samma Maile ma aaune chu tesaile
+     Em7   D     Cadd9  G
+Hawaijaaaaaahaaaaaaaaj ma
+ 
+[Outro]
+  Cadd9  G            C          G
+Uudhi uudhi aakaash ma hawaijahaj chadhera
+  Cadd9  G      C      G
+Ladibudi batasma paaila paaila ganera
+  Cadd9  G              C        G
+Timro anuhaar ko chitra sparsa le banaune cha
+Cadd9  G            C        G
+Timro mutuko dhadkan mutu lai sunaunu cha
+Cadd9  G              C          G
+Uudhi uudhi aakaash ma hawaijahaj chadhera
+Cadd9  G        C      G
+Ladibudi batasma paaila paaila ganera
+Cadd9  G        C      G
+Timro anuhaar ko chitra sparsa le banaune cha
+Cadd9  G            C        G
+Timro mutuko dhadkan mutu lai sunaunu cha
+ 
+Cadd9 G C G x2
+X

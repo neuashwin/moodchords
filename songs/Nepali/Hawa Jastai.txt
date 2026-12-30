@@ -1,0 +1,64 @@
+{title: Hawa Jastai}
+{artist: John Chamling Rai}
+{key: C#m}
+{capo: 1}
+{mood: Romantic}
+{crowd: Friends}
+
+[Verse 1]
+C#m          G#m
+K Cha Timro, Maan Ma K Cha
+Asus2        E    B7
+Bhanideu Na, K Cha
+C#m            G#m
+Ma Nai Chu Ki, Ki Aru Nai Cha
+Asus2                     E          B7
+Yedi Ma Nai Haina Bhanne, Bhandihala Na
+ 
+ 
+[Chorus]
+C#m         G#m                   Asus2  E
+Hawa Jastai Malai Udhna Maan Cha, Aljhai Narakha
+C#m         G#m             Asus2    B
+Timlai Pani Ma Birsidinchu, Mutu, Na Dukhai Rakha
+C#m        G#m              Asus2 E
+Bhaye Jati Sabai Maya Diye, Badhi Bhayecha
+C#m        G#m                  Asus2    B
+Aba Timlai Pani Ma Birsidinchu, Mutu, Na Dukhai Rakha
+ 
+[Verse 2]
+C#m              G#m
+Bujhauna Khojey, Bhanidiye
+Asus2              E    B7
+Timi Bahayek Kohi, Chaina Aru
+C#m         G#m
+Haari Diye, Sumpi Sakey
+Asus2                E        B7
+Timrai Khushi Bhani, Ma Ajhai Roidiye
+ 
+ 
+[Chorus]
+C#m         G#m                   Asus2  E
+Hawa Jastai Malai Udhna Maan Cha, Aljhai Narakha
+C#m         G#m             Asus2    B
+Timlai Pani Ma Birsidinchu, Mutu, Na Dukhai Rakha
+C#m        G#m              Asus2 E
+Bhaye Jati Sabai Maya Diye, Badhi Bhayecha
+C#m        G#m                  Asus2    B
+Aba Timlai Pani Ma Birsidinchu, Mutu, Na Dukhai Rakha
+ 
+ 
+[Chorus]
+C#m         G#m                   Asus2  E
+Hawa Jastai Malai Udhna Maan Cha, Aljhai Narakha
+C#m         G#m             Asus2    B
+Timlai Pani Ma Birsidinchu, Mutu, Na Dukhai Rakha
+C#m        G#m              Asus2 E
+Bhaye Jati Sabai Maya Diye, Badhi Bhayecha
+C#m        G#m                  Asus2    B
+Aba Timlai Pani Ma Birsidinchu, Mutu, Na Dukhai Rakha
+ 
+[Outro]
+C#m           G#m   Asus2   E       B7
+Timrai Khushi Bhani Ma Ajhai Royidiye!
+X

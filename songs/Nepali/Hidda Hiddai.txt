@@ -1,0 +1,35 @@
+{title: Hidda Hiddai}
+{artist: 1974 AD}
+{key: D}
+{capo: none}
+{mood: Campfire}
+{crowd: Friends, Mixed}
+
+D                 F#m
+Hinda hindai, dobatoma
+D7                   G
+Timi ta kaha harai diyau
+ 
+   Em               A7
+Ma bhane chai, almalera
+     A                D
+Timilai tyahi parkhi rahe 2
+ 
+G       A      G            D
+Timile malai, sodhha pani sodhenau
+A                          D
+Timle malai kahile pani khojenau 2
+ 
+Em       F#      Bm
+Aba ta aas pani mari sakyo
+Em          F#        Bm       A
+Rahar haru mutu bata hati sakyo 
+ 
+Em       F#      Bm
+Aba ta aas pani mari sakyo
+Em          F#        Bm
+Rahar haru mutu bata hati sakyo 
+ 
+G                         A
+Kina ho kina, yastai nai bho
+X

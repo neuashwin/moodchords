@@ -1,0 +1,90 @@
+{title: Sambodhan}
+{artist: 1974 AD}
+{key: E}
+{capo: none}
+{mood: Romantic}
+{crowd: Friends, Mixed}
+
+[Intro]
+ 
+E C#m A B7
+ 
+[Verse 1]
+ 
+     E   C#m       G#m        A
+Sambodhan timi lai gardai chu ma
+    E C#m       G#m       A
+Sikeka ti sabai dhun haru le
+     E  C#m      G#m        A
+Samarpan geet yo gardai chu ma
+   E  C#m        G#m       A
+Timrai ti meetha raag haru le
+ 
+[Chorus]
+ 
+G#m         A         E
+   Chhadi gayou hami lai
+G#m          A        E
+   Jeevan ko yo mod ma
+G#m      A           E
+   Samjhana bhai bilayou
+        D  A      E
+Hawa sangai udi gayou
+       D  A        E
+Yaad matra aba rahayo
+ 
+[Verse 2]
+ 
+      E C#m      G#m      A
+Samjhana mutu ma aai rahancha
+      E  C#m       G#m      A
+Bitholcha biyog ka pal haru le
+    E  C#m      G#m      A
+Tadiyou timi na bhetne gari
+      E  C#m        G#m  A
+Aangalcha timrai bhawana le
+ 
+[Chorus]
+ 
+G#m         A         E
+   Chhadi gayou hami lai
+G#m          A        E
+   Jeevan ko yo mod ma
+G#m      A           E
+   Samjhana bhai bilayou
+        D  A      E
+Hawa sangai udi gayou
+       D  A        E
+Yaad matra aba rahayo
+ 
+[Instrumental]
+ 
+G  D  A  E
+Uh hu ah ha
+G  D  A  E
+Uh hu ah ha
+ 
+[Chorus]
+ 
+G#m         A         E
+   Chhadi gayou hami lai
+G#m          A        E
+   Jeevan ko yo mod ma
+G#m      A           E
+   Samjhana bhai bilayou
+        D  A      E
+Hawa sangai udi gayou
+       D  A        E
+Yaad matra aba rahayo
+ 
+[Outro]
+ 
+     E   C#m       G#m        A
+Sambodhan timi lai gardai chu ma
+     E C#m       G#m       A
+Gunjeka yi sabai dhun haru le
+     E  C#m      G#m        A
+Samarpan geet yo gardai chu ma
+      E   C#m      G#m     A
+Swikarchau ki timi hridaya le
+X

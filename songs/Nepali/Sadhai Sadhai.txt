@@ -1,0 +1,143 @@
+{title: Sadhai Sadhai}
+{artist: Mantra}
+{key: A}
+{capo: none}
+{mood: Romantic}
+{crowd: Friends, Mixed}
+
+Strumming Pattern: D-DUUD-DUD
+ 
+[Intro]
+ 
+e|---------------------------------|
+B|---------------------------------|
+G|----4-2-1-2---4-2-1-2---4-2-1-2--|
+D|--2---------2---------2----------|
+A|---------------------------------|
+E|---------------------------------|
+ 
+e|-----------------|
+B|------2-2h3p2----|
+G|--2-4---------4--|
+D|-----------------|
+A|-----------------|
+E|-----------------|
+ 
+e|-------------------------------|
+B|------5-5-----------5-5--------|
+G|--6-7-----------6-7------------|
+D|----------7-6-7---------7-6-7--|
+A|-------------------------------|
+E|-------------------------------|
+ 
+e|-------------------------------|
+B|------5-5-----------2-2h3p2----|
+G|--6-7-----7-6-4-2-4---------4--|
+D|-------------------------------|
+A|-------------------------------|
+E|-------------------------------|
+ 
+[Verse I]
+ 
+A                  Bm
+Sadhai sadhai aai rahancha
+E D         A
+Timro yaad haru
+   A             Bm
+Yo mann eklai gungunaucha
+E   D            A
+Atit ka ti dhun haru
+       F#m         Bm
+Kati tadpe, parkhi rahe
+        A  C#m F#m
+Farki timi aayenau
+    D          Bm
+Bedanama geet kore
+        A  C#m F#m
+Farki timi aayenau
+    D          Bm
+Bedanama geet kore
+    D      E      A
+Sunideu yo geet mero
+       D      E       A
+Amar rahos yo preet hamro
+ 
+[Verse II]
+ 
+A                   Bm
+Herda herdai paari chitiz lai
+E     D             A
+Aansu khascha thaha napaai
+   A                Bm
+Sakne bhaye farkai lyauthe ma
+E    D                A
+Meri maya timro haat samai
+        F#m        Bm
+Kati tadpe, parkhi rahe
+        A  C#m F#m
+Farki timi aayenau
+    D          Bm
+Bedanama geet kore
+        A  C#m F#m
+Farki timi aayenau
+    D          Bm
+Bedanama geet kore
+    D      E    A
+Sunideu sangit mero
+       D      E       A
+Amar rahos yo preet hamro
+ 
+[Solo]
+ 
+F#m    E          D      A
+Juni juni timi sangai jiune
+F#m      E      D         A
+Sapana mero timilai nai paune
+F#m    E          D      A
+Juni juni timi sangai jiune
+F#m      E       D         A
+Sapana mero timi lai nai paune
+     Bm
+Tara kaha pugthyo ra
+        E
+Soche jati sabai
+A                  Bm
+Sadhai sadhai aai rahancha
+E D         A
+Timro yaad haru
+ 
+ 
+F#m    E          D      A
+Juni juni timi sangai jiune
+F#m      E      D         A
+Sapana mero timilai nai paune
+F#m    E          D      A
+Juni juni timi sangai jiune
+F#m      E       D         A
+Sapana mero timi lai nai paune
+     D
+Tara kaha pugthyo ra
+        A
+Soche jati sabai
+ 
+[Outro]
+ 
+A                  Bm
+Sadhai sadhai aai rahancha
+E D         A
+Timro yaad haru
+   A             Bm
+Yo mann eklai gungunaucha
+E   D            A
+Atit ka ti dhun haru
+A                  Bm
+Sadhai sadhai aai rahancha
+E D         A
+Timro yaad haru
+   A             Bm
+Yo mann eklai gungunaucha
+E   D            A
+Atit ka ti dhun haru
+E   D            A
+Atit ka ti dhun haru
+X

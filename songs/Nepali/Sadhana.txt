@@ -1,0 +1,54 @@
+{title: Sadhana}
+{artist: John Chamling Rai}
+{capo: 6}
+{mood: Romantic}
+{crowd: Friends}
+
+[Intro]
+    C         G7
+Mhmm hmm hmm hmm..
+     F       Fm
+Mhmmm …
+ 
+[Chorus]
+            C           G7
+Tetikai choda na kesha lai
+         F          G7
+Udaauna deu haawaa lai
+              C            G7
+Dubchu hola timraa aakhaa mai
+         F            G7
+Dubi rahana cha tyehi malai
+ 
+[Verse]
+C                   Em7
+Ma, Ma maayaa maardina
+                Dm
+Timi lai chaaddina
+                G7
+Ma maayaa maardina
+   C               Em7
+Timi, Mana ma chau mero
+                Dm
+Samjhanaa hau mero
+           G7
+Kaile birsinna
+ 
+[Verse]
+F                       C
+  Chaayaa hau, kaile nachutne
+        Dm           G7
+Sapana hau, har raat aaune
+    Am7               C
+Eh .. Mana yo kaile namarne
+          Dm           G7
+Timlai samjhi, timlai samjhi
+ 
+[Outro]
+C           Em
+Hmm hmmm .. hmmm
+     F
+Hmm hmmm ..
+    G7
+Mhmmm ….
+X

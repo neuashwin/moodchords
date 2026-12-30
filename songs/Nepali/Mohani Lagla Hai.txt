@@ -1,0 +1,103 @@
+{title: Mohani Lagla Hai}
+{artist: Narayan Gopal}
+{key: G}
+{capo: none}
+{mood: Romantic}
+{crowd: Elders, Mixed}
+
+Strumming Pattern: DUX-DU
+ 
+[Intro]
+G      A         G           A       G
+Mohani laagla hai gaaunle ko boli le
+Am                     F
+Danda kanda chahara ko geet le
+G                   Am
+Khyal thatta nagara aljhela bagara
+Am          Em          G    Am
+Birsane lai samjhana ko geet le...
+Am          Em          G
+Birsane lai samjhana ko geet le
+ 
+G      A         G           A       G
+Mohani laagla hai gaaunle ko boli le
+Am                     F
+Danda kanda chahara ko geet le
+G              Am
+Aljhera bagara bhulera kinara
+Am            Em     G      Am
+Nachna gaauna laagyo rahara ho...
+Am            Em         G
+Nachna gaauna laagyo rahara
+ 
+ 
+[Verse]
+G               D              C              G
+Kun sanjog hola kun daiba hola bhet bhayo bagara
+G              A               C             G
+Kun gaaun hola kun thaaun hola basne kun sahara
+G               D              C              G
+Kun sanjog hola kun daiba hola bhet bhayo bagara
+G              A              C             G
+Jhalmalla hola jun thaau hola Kathmandu sahara
+ 
+G      A         G           A       G
+Mohani laagla hai gaaunle ko boli le
+ 
+ 
+[Instrumental]
+G G Em Am D G
+ 
+ 
+[Verse]
+G            D               C                G
+Yo mana udyo joon tara chuna joon tara taadho cha
+G               A           C                  G
+Akaasai baadhna sajilo hola mann baadhna gaaro cha
+G            D               C               G
+Yo mana udyo joon tara chuna joon tara taado cha
+G            A             C             G
+Maya le mana badhiye pachi fukaauna garo cha
+ 
+G      A         G           A       G
+Mohani laagla hai gaaunle ko boli le
+ 
+ 
+[Instrumental]
+G Em Am D G
+ 
+ 
+[Verse]
+G               D               C            G
+Samjhana rahala aaja ko saanjha ramailo bhet ghaata
+G           A             C                 G
+Manako kura nalukai bhana dui bachan haamro saath
+G               D               C                G
+Samjhana rahala aaja ko saanjha ramailo bhet ghaata
+G             A            C             G
+Tasbira basyo manama timro nabhulne jivanbhar
+ 
+ 
+[Outro]
+G      A         G           A       G
+Mohani laagla hai gaaunle ko boli le
+Am                     F
+Danda kanda chahara ko geet le
+G              Am
+Aljhera bagara bhulera kinara
+Am            Em     G      Am
+Nachna gaauna laagyo rahara ho...
+Am            Em         G
+Nachna gaauna laagyo rahara
+ 
+G      A         G           A       G
+Mohani laagla hai gaaunle ko boli le
+G      A         G
+Mohani laagla hai...
+G      A         G
+Mohani laagla hai...
+G      A         G
+Mohani laagla hai...
+G      A         G
+Mohani laagla hai...
+X

@@ -1,0 +1,87 @@
+{title: Hataarindai Bataasindai}
+{artist: Sajjan Raj Vaidya}
+{key: A}
+{capo: 2}
+{mood: Romantic}
+{crowd: Friends}
+
+[Verse]
+G                  D
+Kata Kata Chau Kun Rup Maa,
+      Cadd9    G        D
+Kun Soch Maa, Haraaundai;
+G                 D
+Kun Geeta Ko, Kun Bol Maa,
+    Cadd9      G        D
+Aafai Lai, Pahilyaundai.
+ 
+[Chorus]
+Em                 G
+Parkhi Basechu, Ma Bokera,
+    Cadd9       G      D
+Yo Maya Mero, Dina Timilai:
+Em                 G
+Aaunu Ma Kahan, Maya Timi,
+   Cadd9        G      D
+Hataarindai Bataasindai.
+G     D    Cadd9    G   D
+Hooooooooooooo
+ 
+[Verse]
+Em                G
+Timro Ra Mero, Hamro Katha Ko,
+Cadd9             G        D
+Shirsak Dhairya Banisakecha;
+Em                G
+Timilai Nadekhi, Timro Anuhaar,
+C                G      D     G
+Ankhaa Maa Mero Basisakecha Maya.
+ 
+[Instrumental]
+G     D    Cadd9    G   D [x2]
+Em    G    Cadd9    G   D
+Em    G    Cadd9    G   D  G
+ 
+[Bridge]
+Cadd9         Em
+Shishir Ko Angaara Le
+      G           D
+Bhaakhecha Timro Aagaman,
+   Cadd9              Em
+Yei Maya Ma Nisaasine
+   G             D
+Kasto Hamro Yo Paagalpan?
+ 
+Cadd9         Em
+Shishir Ko Angaara Le
+      G           D
+Bhaakhecha Timro Aagaman,
+   Cadd9              Em
+Yei Maya Ma Nisaasine
+   G             D
+Kasto Hamro Yo Paagalpan?
+ 
+[Instrumental]
+C    Em   G     D [x3]
+C    Em   G     D  G
+ 
+[Verse]
+G                  D
+Kata Kata Chau Kun Rup Maa,
+      Cadd9    G        D
+Kun Soch Maa, Haraaundai;
+G                  D
+Kun Geeta Ko, Kun Bol Maa,
+    Cadd9      G        D
+Aafai Lai, Pahilyaundai.
+ 
+[Chorus]
+Em                  G
+Parkhi Basechau, Ki Bokera,
+   Cadd9       G      D
+Tyo Maya Timro, Dina Malai:
+Em                 G
+Aaudaichu Maya,  Timi Kahan,
+   Cadd9        G     D
+Hataarindai Bataasindai.
+X

@@ -1,0 +1,112 @@
+{title: Phool Ko Aankha Ma}
+{artist: Ani Choying Drolma}
+{key: Db}
+{capo: none}
+{mood: Devotional}
+{crowd: Elders, Mixed}
+
+[Intro]
+D A D A
+D A D D
+ 
+D A Bm A
+D A G D
+ 
+[Verse]
+Bm              F#m D           Em
+Phool ko aankha ma, phoolai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+Bm              F#m D           Em
+Phool ko aankha ma, phoolai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+D               G        D          Em
+Jhulkinchha hai chhayan, basto aansara
+Em        D          A       D
+Kaanda ko aankha ma, kaandai sansara
+ 
+Bm              F#m D           Em
+Phool ko aankha ma, phulai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+[Solo]
+D A D A
+D A Em A
+Bm G Bm D
+ 
+[Verse]
+D             Em        D           Em
+Chhita suddha hos, mero boli Buddha hos
+Bm        D      A          D
+Mero paitala le, kirai na maros
+ 
+D             Em        D           Em
+Chhita suddha hos, mero boli Buddha hos
+Bm        D      A          D
+Mero paitala le, kirai na maros x2
+ 
+D            G            D           Em
+Ramro aankha ma khulchha, ramrai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+Bm              F#m D           Em
+Phool ko aankha ma, phulai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+[Solo]
+D A G D
+D A G D
+ 
+[Verse]
+D             Em        D           Em
+Taha taha jun dehen, kalo ratai ma
+Bm        D      A          D
+Jivan sangeet sunun ma, sukha patai ma
+ 
+D             Em        D           Em
+Taha taha jun dehen, kalo ratai ma
+Bm        D      A          D
+Jivan sangeet sunun ma, sukha patai ma
+ 
+D            G            D           Em
+Sanglo manma khulchha hai, sanglai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+[Verse]
+Bm              F#m D           Em
+Phool ko aankha ma, phoolai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+Bm              F#m D           Em
+Phool ko aankha ma, phoolai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+D               G        D          Em
+Jhulkinchha hai chhayan, basto aansara
+Em        D          A       D
+Kaanda ko aankha ma, kaandai sansara
+ 
+Bm              F#m D           Em
+Phool ko aankha ma, phulai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+ 
+[Outro]
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+Em        D          A            D
+Kaanda ko aankha ma, kaandai sansara
+X

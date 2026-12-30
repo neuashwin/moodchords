@@ -1,0 +1,38 @@
+{title: Samjhi Baschu}
+{artist: 1974 AD}
+{capo: none}
+{mood: Nostalgic}
+{crowd: Friends, Mixed}
+
+[Chords]
+Eadd9: 001520
+F#m: 002440
+G#m: 004660
+A: 006775
+ 
+[Verse]
+E             Eadd9
+Samjhi Baschu,Kata Kata
+F#m             G#m
+Yo sanjh ko Manda raat ma
+A             C              B        B7*
+Kaaaati Dherai Timilai matrai timilai.
+E
+Timilai nai
+Eadd9     F#m        G#m          A
+Samjhera,Samjheraaaaaaa.............
+ 
+[Chorus]
+B                          A
+Every time I look at star,I see your Smiling Face
+B                          A
+Try so hard to work it out But everything is out of place
+G#m
+Just lend me photograph
+C#m
+But the true is there in apart
+B                                E
+Please Tell me...We'll meet again
+ 
+(Play rest of the lyrics with the same chords)
+X

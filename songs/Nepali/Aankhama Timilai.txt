@@ -1,0 +1,71 @@
+{title: Aankhama Timilai}
+{artist: Nabin K Bhattarai}
+{key: G}
+{capo: none}
+{mood: Romantic}
+{crowd: Friends, Mixed}
+
+Strumming Pattern: DD-UU-DD
+ 
+[Verse 1]
+     G      Am       C      D      G
+Ankhama timilai paaunchu ma dherai dherai
+     G      Am       C      D      G
+Ankhama timilai paaunchu ma dherai dherai
+ 
+    G        Am       C      D       G
+Sapanima timilai paaunchu nindrai bhari
+    G        Am       C      D       G
+Sapanima timilai paaunchu nindrai bhari
+ 
+ 
+[Pre-chorus]
+   Em      C        D           G
+Jalai aaphulai dekhauna ma sakdina
+   Em      C        D           G
+Jalai aaphulai dekhauna ma sakdina
+ 
+ 
+[Chorus]
+  G      Am     C         D      G
+Maya timilai garchu ma dherai dherai
+  G      Am     C         D      G
+Maya timilai garchu ma dherai dherai
+ 
+ 
+[Verse 2]
+  G      Am        C        D      G
+Liyi timilai hidne chu ma sadhai sadhai
+  G      Am        C        D      G
+Liyi timilai hidne chu ma sadhai sadhai
+    G        Am         C        D      G
+Angaloma timilai rakhne chu ma sadhai sadhai
+    G        Am         C        D      G
+Angaloma timilai rakhne chu ma sadhai sadhai
+ 
+ 
+[Pre-chorus]
+    Em       Am     D        G
+Tukrai aaphailai jodna ma sakdina
+    Em       Am     D        G
+Tukrai aaphailai jodna ma sakdina
+ 
+ 
+[Chorus]
+  G      Am     C         D      G
+Maya timilai garchu ma dherai dherai
+  G      Am     C         D      G
+Maya timilai garchu ma dherai dherai
+ 
+ 
+[Pre-chorus]
+   Em      C        D           G
+Jalai aaphulai dekhauna ma sakdina
+   Em      C        D           G
+Jalai aaphulai dekhauna ma sakdina
+ 
+ 
+[Outro]
+  G      Am     C         D      G
+Maya timilai garchu ma dherai dherai
+X

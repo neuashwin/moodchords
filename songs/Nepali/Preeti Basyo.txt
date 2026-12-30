@@ -1,0 +1,81 @@
+{title: Preeti Basyo}
+{artist: Nima Rumba}
+{key: D}
+{capo: none}
+{mood: Romantic}
+{crowd: Friends, Mixed}
+
+[Verse 1]
+ 
+D      A                G  E  F# G
+Mayalu Nasama Jhumirahechu
+       D  A           G    G  A
+Harshale Geet Ma Garahechu
+         D   A              G   E  F# G
+Timro Muhar Aakhama Jhalkrahecha
+       D  A           G    G  A
+Timro Maya Mutuma Salkirahecha
+ 
+[Chorus]
+ 
+D               A
+Aaja Timro Mero Preeti Basyo
+   G              A
+Prem Bandhanma Jiwan Fasyo
+D               A
+Aaja Timro Mero Preeti Basyo
+   G              A
+Prem Bandhanma Jiwan Fasyo
+E                 F#
+Bhagwan Bhaki Timi Mageko Thie
+G                 A
+Aaja Sapana Mero Sakar Bhayo
+      Em           A    G                     A
+Ma Gauchu, Ma Jhumchu Pagal Jhai Aaja Timro Naam Karauchuu
+      D   A      G            G          A
+Sunideu Mayalu Timro Nimti YO Jyaanai Dinchu
+      Em           A    G                     A
+Ma Gauchu, Ma Jhumchu Pagal Jhai Aaja Timro Naam Karauchuu
+      D   A      G            G          A
+Sunideu Mayalu Timro Nimti YO Jyaanai Dinchu
+ 
+ 
+[Verse 2]
+ 
+     D    A                   G
+Juntara Chaune Cha Aajako Tyo Saajhma
+     D   A                    G      G  A
+Lukauna Chahanchu Timilai Mutu Majhma
+    D   A                 G          E  F# G
+Aau Na Nachau Na Haasau Hami Saathma
+     D   A            G      G  A
+Gaau Na Milai Haat Haatma
+ 
+[Chorus]
+D               A
+Aaja Timro Mero Preeti Basyo
+   G              A
+Prem Bandhanma Jiwan Fasyo
+D               A
+Aaja Timro Mero Preeti Basyo
+   G              A
+Prem Bandhanma Jiwan Fasyo
+E                 F#
+Bhagwan Bhaki Timi Mageko Thie
+G                 A
+Aaja Sapana Mero Sakar Bhayo
+      Em           A    G                     A
+Ma Gauchu, Ma Jhumchu Pagal Jhai Aaja Timro Naam Karauchuu
+      D   A      G            G          A
+Sunideu Mayalu Timro Nimti YO Jyaanai Dinchu
+      Em           A    G                     A
+Ma Gauchu, Ma Jhumchu Pagal Jhai Aaja Timro Naam Karauchuu
+      D   A      G            G          A
+Sunideu Mayalu Timro Nimti YO Jyaanai Dinchu
+   G                      A
+Preeti basyo, maya basyo, preeti basyo
+   G                      A
+Preeti basyo, maya basyo, preeti basyo
+   G                      A
+Preeti basyo, maya basyo, preeti basyo
+X

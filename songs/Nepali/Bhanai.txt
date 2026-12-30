@@ -1,0 +1,67 @@
+{title: Bhanai}
+{artist: Tribal Rain}
+{key: Gb}
+{capo: 1}
+{mood: Campfire}
+{crowd: Friends}
+
+[Intro]
+ 
+F               G
+Hera timro lagi taara todi dinchu
+   F                    Em
+Ta bhanai matra ho euta bhanai matra ho
+F               G                F  Em
+Hera timro lagi jiwan tyagi dinchu...
+ 
+[Verse]
+ 
+Dm           Em       F    Em
+Ti bachan ta haina ho bhawana
+  Dm        Em       F    Em
+Kehi rahane chaina timi bina
+  Dm        Em           F       Em
+Marera kaha janchu malai tha chaina
+     Dm         Em         E    Am
+Tara timi sanga jiuna feri paudina
+ 
+[Chorus]
+ 
+F               G
+Hera timro lagi baadal saari dinchu
+   F                     Em
+Ta bhanai matra ho, euta bhanai matra ho
+F               G               F  Em
+Hera timro lagi sabai roki dinchu...
+ 
+[Verse]
+ 
+Dm           Em       F    Em
+Ti bachan ta haina ho bhawana
+  Dm        Em       F    Em
+Kehi rahane chaina timi bina
+  Dm        Em           F       Em
+Marera kaha janchu malai tha chaina
+     Dm         Em         E    Am
+Tara timi sanga jiuna feri paudina
+ 
+[Bridge]
+ 
+D#m7               C
+Timi nai chainau vane
+           F            C
+Ma ta euta bhrama matra ho
+F                  C
+Timi nai chainau vane
+           D#m7        Am  Em  Am  Em
+Ma ta euta vanai matra ho ooo…
+ 
+Fsus2              C
+Timi nai chainau vane
+           F            C
+Ma ta euta bhrama matra ho
+F                  C
+Timi nai chainau vane
+           Fsus2       C   F   C   G
+Ma ta euta vanai matra ho ooo…
+X
