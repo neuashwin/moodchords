@@ -2,6 +2,7 @@
 {artist: Arijit Singh}
 {key: Bb}
 {capo: 3}
+{duration: 4:24}
 {mood: Campfire}
 {crowd: Friends}
 

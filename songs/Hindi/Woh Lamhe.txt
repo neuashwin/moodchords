@@ -1,6 +1,7 @@
 {title: Woh Lamhe}
 {artist: Atif Aslam}
 {capo: none}
+{duration: 5:20}
 {mood: Sad}
 {crowd: Friends}
 

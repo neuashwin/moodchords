@@ -2,6 +2,7 @@
 {artist: Passenger}
 {key: Em}
 {capo: 7}
+{duration: 4:12}
 {mood: Sad}
 {crowd: Friends, Mixed}
 

@@ -2,6 +2,7 @@
 {artist: Ani Choying Drolma}
 {key: Db}
 {capo: none}
+{duration: 5:10}
 {mood: Devotional}
 {crowd: Elders, Mixed}
 

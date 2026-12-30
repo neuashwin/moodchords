@@ -2,6 +2,7 @@
 {artist: The Local Train}
 {key: E}
 {capo: none}
+{duration: 3:53}
 {mood: Campfire}
 {crowd: Friends}
 

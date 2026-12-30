@@ -2,6 +2,7 @@
 {artist: Eric Clapton}
 {key: A}
 {capo: none}
+{duration: 4:31}
 {mood: Sad}
 {crowd: Elders, Mixed}
 

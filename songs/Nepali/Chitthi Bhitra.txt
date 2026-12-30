@@ -1,6 +1,7 @@
 {title: Chitthi Bhitra}
 {artist: Sajjan Raj Vaidya}
 {capo: 4}
+{duration: 5:02}
 {mood: Nostalgic}
 {crowd: Friends}
 

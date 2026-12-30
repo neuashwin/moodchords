@@ -2,6 +2,7 @@
 {artist: The Police}
 {key: Ab}
 {capo: 1}
+{duration: 4:11}
 {mood: Nostalgic}
 {crowd: Elders, Mixed}
 

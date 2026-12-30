@@ -2,6 +2,7 @@
 {artist: Arijit Singh}
 {key: C}
 {capo: none}
+{duration: 4:28}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

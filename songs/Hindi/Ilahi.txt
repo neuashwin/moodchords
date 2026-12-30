@@ -2,6 +2,7 @@
 {artist: Arijit Singh}
 {key: A}
 {capo: none}
+{duration: 3:48}
 {mood: Jolly}
 {crowd: Friends}
 

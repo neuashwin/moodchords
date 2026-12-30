@@ -2,6 +2,7 @@
 {artist: Nabin K Bhattarai}
 {key: G}
 {capo: none}
+{duration: 5:27}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

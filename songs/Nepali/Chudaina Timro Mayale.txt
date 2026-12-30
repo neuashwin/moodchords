@@ -1,6 +1,7 @@
 {title: Chudaina Timro Mayale}
 {artist: 1974 AD}
 {capo: none}
+{duration: 4:15}
 {mood: Sad}
 {crowd: Friends, Mixed}
 

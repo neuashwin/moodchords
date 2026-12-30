@@ -1,6 +1,7 @@
 {title: Taal Ko Pani}
 {artist: Nepathya}
 {capo: none}
+{duration: 3:34}
 {mood: Dance}
 {crowd: Elders, Friends, Mixed}
 

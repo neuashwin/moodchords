@@ -1,6 +1,7 @@
 {title: Mere Sapno Ki Rani}
 {artist: Kishore Kumar}
 {capo: none}
+{duration: 5:00}
 {mood: Jolly}
 {crowd: Elders, Mixed}
 

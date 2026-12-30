@@ -1,6 +1,7 @@
 {title: Yo Samjhine Mann Chha}
 {artist: Narayan Gopal}
 {capo: 3}
+{duration: 5:03}
 {mood: Nostalgic}
 {crowd: Elders}
 

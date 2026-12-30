@@ -1,6 +1,7 @@
 {title: Kutu Ma Kutu}
 {artist: Rajan Raj Shiwakoti & Melina Rai}
 {capo: none}
+{duration: 5:33}
 {mood: Dance}
 {crowd: Friends, Mixed, Kids}
 

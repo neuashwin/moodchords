@@ -2,6 +2,7 @@
 {artist: Narayan Gopal}
 {key: F}
 {capo: none}
+{duration: 6:12}
 {mood: Nostalgic}
 {crowd: Elders}
 

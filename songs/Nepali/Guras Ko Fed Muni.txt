@@ -1,6 +1,7 @@
 {title: Guras Ko Fed Muni}
 {artist: Sabin Rai}
 {capo: none}
+{duration: 6:10}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

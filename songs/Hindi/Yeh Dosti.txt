@@ -1,6 +1,7 @@
 {title: Yeh Dosti}
 {artist: Kishore Kumar & Manna Dey}
 {capo: none}
+{duration: 5:21}
 {mood: Campfire}
 {crowd: Elders, Mixed, Kids}
 

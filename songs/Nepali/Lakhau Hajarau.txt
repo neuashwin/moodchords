@@ -1,6 +1,7 @@
 {title: Lakhau Hajarau}
 {artist: Yabesh Thapa}
 {capo: none}
+{duration: 4:21}
 {mood: Romantic}
 {crowd: Friends}
 

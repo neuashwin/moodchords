@@ -2,6 +2,7 @@
 {artist: Prateek Kuhad}
 {key: B}
 {capo: none}
+{duration: 4:41}
 {mood: Sad}
 {crowd: Friends}
 

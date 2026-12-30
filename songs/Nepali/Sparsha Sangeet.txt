@@ -2,6 +2,7 @@
 {artist: Purna Rai}
 {key: F}
 {capo: 5}
+{duration: 6:07}
 {mood: Romantic}
 {crowd: Friends}
 

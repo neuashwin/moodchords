@@ -2,6 +2,7 @@
 {artist: Ed Sheeran}
 {key: C#m}
 {capo: none}
+{duration: 3:53}
 {mood: Dance}
 {crowd: Friends, Mixed}
 

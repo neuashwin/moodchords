@@ -2,6 +2,7 @@
 {artist: Lady Gaga & Bradley Cooper}
 {key: Em}
 {capo: none}
+{duration: 3:35}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

@@ -2,6 +2,7 @@
 {artist: The Beatles}
 {key: F}
 {capo: none}
+{duration: 2:05}
 {mood: Sad}
 {crowd: Elders, Mixed}
 

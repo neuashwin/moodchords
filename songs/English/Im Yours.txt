@@ -2,6 +2,7 @@
 {artist: Jason Mraz}
 {key: B}
 {capo: 4}
+{duration: 4:02}
 {mood: Jolly}
 {crowd: Friends, Mixed, Kids}
 

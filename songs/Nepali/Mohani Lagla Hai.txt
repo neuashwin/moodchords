@@ -2,6 +2,7 @@
 {artist: Narayan Gopal}
 {key: G}
 {capo: none}
+{duration: 5:21}
 {mood: Romantic}
 {crowd: Elders, Mixed}
 

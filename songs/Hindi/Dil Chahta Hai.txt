@@ -1,6 +1,7 @@
 {title: Dil Chahta Hai}
 {artist: Shankar Mahadevan}
 {capo: none}
+{duration: 5:10}
 {mood: Jolly}
 {crowd: Friends}
 

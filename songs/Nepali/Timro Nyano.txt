@@ -1,6 +1,7 @@
 {title: Timro Nyano}
 {artist: The Uglyz}
 {capo: none}
+{duration: 4:14}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

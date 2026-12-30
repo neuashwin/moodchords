@@ -2,6 +2,7 @@
 {artist: Sushant KC}
 {key: C}
 {capo: 2}
+{duration: 4:13}
 {mood: Romantic}
 {crowd: Friends}
 

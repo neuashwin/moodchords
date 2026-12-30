@@ -2,6 +2,7 @@
 {artist: The Himalayans}
 {key: A}
 {capo: none}
+{duration: 4:23}
 {mood: Jolly}
 {crowd: Elders, Mixed, Kids}
 

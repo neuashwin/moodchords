@@ -1,6 +1,7 @@
 {title: Chekyo Chekyo}
 {artist: Nepathya}
 {capo: none}
+{duration: 3:58}
 {mood: Dance}
 {crowd: Elders, Friends, Mixed}
 

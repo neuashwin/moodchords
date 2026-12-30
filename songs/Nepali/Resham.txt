@@ -1,6 +1,7 @@
 {title: Resham}
 {artist: Nepathya}
 {capo: none}
+{duration: 4:50}
 {mood: Campfire}
 {crowd: Elders, Friends, Mixed}
 

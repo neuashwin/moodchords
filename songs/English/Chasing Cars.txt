@@ -2,6 +2,7 @@
 {artist: Snow Patrol}
 {key: A}
 {capo: none}
+{duration: 4:25}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

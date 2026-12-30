@@ -2,6 +2,7 @@
 {artist: Pink Floyd}
 {key: Em}
 {capo: none}
+{duration: 5:38}
 {mood: Sad}
 {crowd: Friends}
 

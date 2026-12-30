@@ -1,6 +1,7 @@
 {title: Jati Maya Laaye Pani}
 {artist: Arun Thapa}
 {capo: none}
+{duration: 5:27}
 {mood: Sad}
 {crowd: Elders}
 

@@ -2,6 +2,7 @@
 {artist: John Legend}
 {key: Fm}
 {capo: 1}
+{duration: 4:29}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

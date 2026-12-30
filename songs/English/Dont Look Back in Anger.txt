@@ -2,6 +2,7 @@
 {artist: Oasis}
 {key: C}
 {capo: none}
+{duration: 4:53}
 {mood: Campfire}
 {crowd: Friends, Mixed}
 

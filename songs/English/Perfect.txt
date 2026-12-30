@@ -2,6 +2,7 @@
 {artist: Ed Sheeran}
 {key: Ab}
 {capo: 1}
+{duration: 4:23}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

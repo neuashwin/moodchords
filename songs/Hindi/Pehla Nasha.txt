@@ -2,6 +2,7 @@
 {artist: Udit Narayan & Sadhana Sargam}
 {key: D}
 {capo: none}
+{duration: 4:51}
 {mood: Romantic}
 {crowd: Elders, Mixed}
 

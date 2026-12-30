@@ -2,6 +2,7 @@
 {artist: Patriotic classic}
 {key: A}
 {capo: none}
+{duration: 4:59}
 {mood: Nostalgic}
 {crowd: Elders, Mixed, Kids}
 

@@ -1,6 +1,7 @@
 {title: Kabira}
 {artist: Tochi Raina & Rekha Bhardwaj}
 {capo: none}
+{duration: 3:43}
 {mood: Campfire}
 {crowd: Friends}
 

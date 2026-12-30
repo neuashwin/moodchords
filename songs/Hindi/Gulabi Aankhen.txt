@@ -1,6 +1,7 @@
 {title: Gulabi Aankhen}
 {artist: Mohammed Rafi}
 {capo: none}
+{duration: 3:19}
 {mood: Jolly}
 {crowd: Elders, Mixed}
 

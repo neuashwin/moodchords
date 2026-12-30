@@ -2,6 +2,7 @@
 {artist: Sajjan Raj Vaidya}
 {key: A}
 {capo: 2}
+{duration: 5:30}
 {mood: Romantic}
 {crowd: Friends}
 

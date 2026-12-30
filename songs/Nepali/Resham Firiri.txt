@@ -2,6 +2,7 @@
 {artist: Folk}
 {key: A}
 {capo: none}
+{duration: 4:56}
 {mood: Campfire}
 {crowd: Elders, Mixed, Kids}
 

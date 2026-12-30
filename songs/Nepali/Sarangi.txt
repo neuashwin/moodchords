@@ -2,6 +2,7 @@
 {artist: Sushant KC}
 {key: Db}
 {capo: 1}
+{duration: 4:48}
 {mood: Romantic}
 {crowd: Friends}
 

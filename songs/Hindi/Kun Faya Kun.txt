@@ -1,6 +1,7 @@
 {title: Kun Faya Kun}
 {artist: A.R. Rahman, Javed Ali & Mohit Chauhan}
 {capo: none}
+{duration: 7:50}
 {mood: Devotional}
 {crowd: Mixed}
 

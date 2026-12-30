@@ -2,6 +2,7 @@
 {artist: 1974 AD}
 {key: C}
 {capo: none}
+{duration: 5:32}
 {mood: Nostalgic}
 {crowd: Elders, Mixed, Kids}
 

@@ -1,6 +1,7 @@
 {title: Gurasai Fulyo}
 {artist: 1974 AD}
 {capo: none}
+{duration: 6:58}
 {mood: Campfire}
 {crowd: Elders, Friends, Mixed}
 

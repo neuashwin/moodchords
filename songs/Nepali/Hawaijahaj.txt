@@ -1,6 +1,7 @@
 {title: Hawaijahaj}
 {artist: Sajjan Raj Vaidya}
 {capo: 4}
+{duration: 5:25}
 {mood: Jolly}
 {crowd: Friends, Mixed}
 

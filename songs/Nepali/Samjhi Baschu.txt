@@ -1,6 +1,7 @@
 {title: Samjhi Baschu}
 {artist: 1974 AD}
 {capo: none}
+{duration: 4:34}
 {mood: Nostalgic}
 {crowd: Friends, Mixed}
 

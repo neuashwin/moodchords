@@ -1,6 +1,7 @@
 {title: Lag Ja Gale}
 {artist: Lata Mangeshkar}
 {capo: 1}
+{duration: 4:17}
 {mood: Romantic}
 {crowd: Elders, Mixed}
 

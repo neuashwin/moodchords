@@ -2,6 +2,7 @@
 {artist: John Chamling Rai}
 {key: C#m}
 {capo: 1}
+{duration: 4:54}
 {mood: Romantic}
 {crowd: Friends}
 

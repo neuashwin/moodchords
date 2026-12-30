@@ -1,6 +1,7 @@
 {title: Namuna}
 {artist: Sabin Rai}
 {capo: none}
+{duration: 4:14}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

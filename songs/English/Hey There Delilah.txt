@@ -2,6 +2,7 @@
 {artist: Plain White T's}
 {key: D}
 {capo: none}
+{duration: 3:53}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

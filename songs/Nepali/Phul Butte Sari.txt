@@ -2,6 +2,7 @@
 {artist: Marmik Lama}
 {key: D}
 {capo: none}
+{duration: 4:15}
 {mood: Dance}
 {crowd: Elders, Friends, Mixed, Kids}
 

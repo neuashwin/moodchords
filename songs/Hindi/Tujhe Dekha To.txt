@@ -2,6 +2,7 @@
 {artist: Kumar Sanu & Lata Mangeshkar}
 {key: Em}
 {capo: none}
+{duration: 5:03}
 {mood: Romantic}
 {crowd: Elders, Mixed}
 

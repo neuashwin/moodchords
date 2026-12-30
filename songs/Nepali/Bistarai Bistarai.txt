@@ -1,6 +1,7 @@
 {title: Bistarai Bistarai}
 {artist: Rohit John Chettri}
 {capo: none}
+{duration: 3:48}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

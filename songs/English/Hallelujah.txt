@@ -2,6 +2,7 @@
 {artist: Leonard Cohen / Jeff Buckley}
 {key: C}
 {capo: 5}
+{duration: 4:38}
 {mood: Sad}
 {crowd: Mixed}
 

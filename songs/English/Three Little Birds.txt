@@ -2,6 +2,7 @@
 {artist: Bob Marley}
 {key: A}
 {capo: none}
+{duration: 3:01}
 {mood: Jolly}
 {crowd: Elders, Mixed, Kids}
 

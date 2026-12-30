@@ -1,6 +1,7 @@
 {title: Kya Hua Tera Wada}
 {artist: Mohammed Rafi}
 {capo: 3}
+{duration: 4:17}
 {mood: Sad}
 {crowd: Elders, Mixed}
 

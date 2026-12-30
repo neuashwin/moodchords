@@ -1,6 +1,7 @@
 {title: Thamana Haat}
 {artist: Samir Shrestha}
 {capo: none}
+{duration: 3:52}
 {mood: Romantic}
 {crowd: Friends}
 

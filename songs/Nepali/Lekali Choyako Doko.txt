@@ -2,6 +2,7 @@
 {artist: Ram Thapa}
 {key: G}
 {capo: none}
+{duration: 2:56}
 {mood: Campfire}
 {crowd: Elders, Mixed, Kids}
 

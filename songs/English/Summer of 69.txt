@@ -2,6 +2,7 @@
 {artist: Bryan Adams}
 {key: D}
 {capo: none}
+{duration: 3:36}
 {mood: Party}
 {crowd: Friends, Mixed}
 

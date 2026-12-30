@@ -2,6 +2,7 @@
 {artist: 1974 AD}
 {key: D}
 {capo: none}
+{duration: 5:18}
 {mood: Campfire}
 {crowd: Friends, Mixed}
 

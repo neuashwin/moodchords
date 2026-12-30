@@ -2,6 +2,7 @@
 {artist: Kodaline}
 {key: C}
 {capo: 4}
+{duration: 3:50}
 {mood: Sad}
 {crowd: Friends}
 

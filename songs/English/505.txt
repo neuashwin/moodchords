@@ -2,6 +2,7 @@
 {artist: Arctic Monkeys}
 {key: Em}
 {capo: none}
+{duration: 4:13}
 {mood: Sad}
 {crowd: Friends}
 

@@ -2,6 +2,7 @@
 {artist: Mantra}
 {key: A}
 {capo: none}
+{duration: 6:31}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

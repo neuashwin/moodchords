@@ -2,6 +2,7 @@
 {artist: Ben E. King}
 {key: A}
 {capo: 2}
+{duration: 2:54}
 {mood: Romantic}
 {crowd: Elders, Mixed}
 

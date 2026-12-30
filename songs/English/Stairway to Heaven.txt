@@ -2,6 +2,7 @@
 {artist: Led Zeppelin}
 {key: Am}
 {capo: none}
+{duration: 8:02}
 {mood: Nostalgic}
 {crowd: Friends, Mixed}
 

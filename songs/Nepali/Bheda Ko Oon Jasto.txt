@@ -2,6 +2,7 @@
 {artist: Nepathya}
 {key: F}
 {capo: none}
+{duration: 4:11}
 {mood: Dance}
 {crowd: Elders, Friends, Mixed, Kids}
 

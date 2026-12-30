@@ -2,6 +2,7 @@
 {artist: Lynyrd Skynyrd}
 {key: D}
 {capo: none}
+{duration: 4:43}
 {mood: Party}
 {crowd: Elders, Mixed}
 

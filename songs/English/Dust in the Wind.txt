@@ -2,6 +2,7 @@
 {artist: Kansas}
 {key: C}
 {capo: none}
+{duration: 3:26}
 {mood: Nostalgic}
 {crowd: Elders, Mixed}
 

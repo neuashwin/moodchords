@@ -2,6 +2,7 @@
 {artist: a-ha}
 {key: Bm}
 {capo: 2}
+{duration: 3:48}
 {mood: Dance}
 {crowd: Friends, Mixed}
 

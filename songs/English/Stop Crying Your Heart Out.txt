@@ -2,6 +2,7 @@
 {artist: Oasis}
 {key: D}
 {capo: none}
+{duration: 5:03}
 {mood: Sad}
 {crowd: Friends}
 

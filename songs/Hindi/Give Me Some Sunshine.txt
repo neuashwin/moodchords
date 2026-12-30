@@ -2,6 +2,7 @@
 {artist: Suraj Jagan & Sharman Joshi}
 {key: C}
 {capo: none}
+{duration: 4:07}
 {mood: Campfire}
 {crowd: Friends, Mixed}
 

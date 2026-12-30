@@ -2,6 +2,7 @@
 {artist: 1974 AD}
 {key: E}
 {capo: none}
+{duration: 4:47}
 {mood: Romantic}
 {crowd: Friends, Mixed}
 

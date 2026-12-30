@@ -1,6 +1,7 @@
 {title: Pahilo Junima}
 {artist: 1974 AD}
 {capo: none}
+{duration: 4:22}
 {mood: Romantic}
 {crowd: Elders, Friends, Mixed}
 

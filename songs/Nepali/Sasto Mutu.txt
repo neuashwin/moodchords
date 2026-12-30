@@ -1,6 +1,7 @@
 {title: Sasto Mutu}
 {artist: Sajjan Raj Vaidya}
 {capo: none}
+{duration: 4:24}
 {mood: Sad}
 {crowd: Friends}
 

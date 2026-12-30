@@ -1,6 +1,7 @@
 {title: Adhuro Prem}
 {artist: Axix Band}
 {capo: none}
+{duration: 4:28}
 {mood: Sad}
 {crowd: Friends}
 

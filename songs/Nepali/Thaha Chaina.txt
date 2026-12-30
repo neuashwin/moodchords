@@ -2,6 +2,7 @@
 {artist: The Edge Band}
 {key: G}
 {capo: none}
+{duration: 6:10}
 {mood: Sad}
 {crowd: Friends}
 

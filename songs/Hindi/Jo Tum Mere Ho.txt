@@ -2,6 +2,7 @@
 {artist: Anuv Jain}
 {key: E}
 {capo: 4}
+{duration: 4:11}
 {mood: Romantic}
 {crowd: Friends}
 
