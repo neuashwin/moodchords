@@ -1,0 +1,90 @@
+{title: Here Comes the Sun}
+{artist: The Beatles}
+{key: A}
+{capo: 7}
+{mood: Jolly}
+{crowd: Elders, Mixed, Kids}
+
+Capo 7th Fret
+ 
+[Intro]
+D     D     G     A7     x2
+ 
+[Chorus]
+D       Dsus2 D
+  Here comes the sun
+G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
+ 
+Bmadd11 Asus4 G6 Asus4 A7
+ 
+[Verse 1]
+D       Dsus2 D                 G                  A7     A7sus4
+ Little dar - ling, it's been a long, cold, lonely winter
+D       Dsus2 D                 G                       A7   A7sus4
+ Little dar - ling, it feels like years since it's been here
+ 
+[Chorus 2]
+D       Dsus2 D
+  Here comes the sun
+G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
+ 
+Bmadd11 Asus4 G6 Asus4 A7 D A7
+ 
+[Verse 2]
+D       Dsus2 D                   G                  A7   A7sus4
+ Little dar - ling, the smile's returning to their faces
+D       Dsus2 D                   G                      A7  A7sus4
+ Little dar - ling, it seems like years since it's been here
+ 
+[Chorus 3]
+D       Dsus2 D
+  Here comes the sun
+G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
+ 
+Bmadd11 Asus4 G6 Asus4 A7 D A7
+ 
+[Bridge]
+F C G/B G D A7
+F C G/B G D A7 x5
+Sun, sun, sun, here it comes
+ 
+A7 A7sus4 A7 A7sus4 A
+ 
+[Verse 3]
+D       Dsus2 D                 G                A7  A7sus4
+ Little dar - ling, I feel that ice is slowly melting
+D       Dsus2 D                   G                       A7  A7sus4
+ Little dar - ling, it seems like years since it's been clear
+ 
+[Chorus 4]
+D       Dsus2 D
+  Here comes the sun
+G                E7
+  Here comes the sun
+          D     Dsus2 D
+And I say  it's all   right
+ 
+Bmadd11 Asus4 G6 Asus4 A7
+ 
+[Chorus 5]
+D      Dsus2 D
+  Here comes the sun
+G                E7
+  Here comes the sun
+            D   Dsus2 D
+  It's alright
+ 
+Bmadd11 Asus4 G6 Asus4 A7
+ 
+D      Dsus2 D
+  It's all   right
+X
